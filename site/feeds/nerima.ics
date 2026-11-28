@@ -93,35 +93,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  0FvNb5&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:38267fbc807c@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T003000Z
-DTEND:20261128T063000Z
-SUMMARY:献血バス 光が丘公園 けやき広場
-LOCATION:東京都練馬区光が丘4-1-1
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
- ru7&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.g
- l/s6YQQ8onSRY76ycS7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oru7&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:984c56566bff@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T001000Z
-DTEND:20261128T040000Z
-SUMMARY:献血バス 大泉第二小学校
-LOCATION:東京都練馬区南大泉4-29-11
-DESCRIPTION:受付: 9:10~13:00\nWeb予約 (ラブラッド): https://www.ke
- nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007or7B&sy=2026&sm
- =11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.gl/GDhRHkFe2pB4
- Xrow6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07or7B&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:881aa6496e6a@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261205T003000Z

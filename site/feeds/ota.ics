@@ -153,21 +153,6 @@ URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
  31
 END:VEVENT
 BEGIN:VEVENT
-UID:8607d349bbc2@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 大田区嶺町特別出張所
-LOCATION:東京都大田区田園調布本町7-1
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- oaz4&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/zNUguxEyVSKCKNSx7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oaz4&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:49e0676680ce@kenketsu-bus
 DTSTAMP:20261023T141343Z
 DTSTART:20261129T010000Z

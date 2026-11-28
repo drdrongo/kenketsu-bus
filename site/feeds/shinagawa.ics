@@ -37,21 +37,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oazl&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:8dffa7640644@kenketsu-bus
-DTSTAMP:20261105T172249Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 東急武蔵小山駅前ロータリー
-LOCATION:東京都品川区小山3‐4‐8
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ob0k&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/Ej9k4BighGUohmft6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ob0k&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:c5ccd904785e@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261206T010000Z
@@ -80,5 +65,20 @@ DESCRIPTION:受付: 10:00~11:00 / 12:30~16:30\nWeb予約 (ラブラッド):
  03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07olLO&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:7a58b6001c85@kenketsu-bus
+DTSTAMP:20261128T173103Z
+DTSTART:20261225T010000Z
+DTEND:20261225T073000Z
+SUMMARY:献血バス 東京品川病院 2号館講堂
+LOCATION:東京都品川区東大井6-3-22
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000001
+ iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/asvE4ozow8JVz2HdA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 01iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 END:VCALENDAR

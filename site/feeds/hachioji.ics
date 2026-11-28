@@ -95,36 +95,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS0000
  01JYOqQAO&sy=2026&sm=10&sd=06&ey=2026&em=11&ed=30
 END:VEVENT
 BEGIN:VEVENT
-UID:4b6bba23fc8d@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス ぐりーんうぉーく多摩
-LOCATION:東京都八王子市別所2-56
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- olig&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/mzLTLt2G3BfzJ2Cp7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07olig&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:2eadad1067cd@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス イトーヨーカドー八王子店
-LOCATION:東京都八王子市狭間町1462-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- pAP6&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/Yvm9uDWsUcfqJFxA9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07pAP6&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:5f950d4cdbf1@kenketsu-bus
 DTSTAMP:20261023T141343Z
 DTSTART:20261129T023000Z

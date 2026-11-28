@@ -172,21 +172,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ou9S&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:5a4e83466477@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 都営新宿線 瑞江駅
-LOCATION:東京都江戸川区瑞江2-2-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovZf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/tKGTZ4jjUSp41jzG7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovZf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:a03661af6eac@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261205T010000Z

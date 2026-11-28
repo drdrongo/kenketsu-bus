@@ -2352,36 +2352,6 @@ DESCRIPTION:受付: 9:30~11:30\n地図: https://maps.app.goo.gl/n5tQeRBFM5C
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4b6bba23fc8d@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス ぐりーんうぉーく多摩
-LOCATION:東京都八王子市別所2-56
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- olig&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/mzLTLt2G3BfzJ2Cp7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07olig&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:2eadad1067cd@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス イトーヨーカドー八王子店
-LOCATION:東京都八王子市狭間町1462-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- pAP6&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/Yvm9uDWsUcfqJFxA9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07pAP6&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:b31a2ce91b3a@kenketsu-bus
 DTSTAMP:20261127T185636Z
 DTSTART:20261128T023000Z
@@ -2395,96 +2365,6 @@ DESCRIPTION:受付: 11:30-16:00\nWeb予約 (ラブラッド): https://www.k
  l
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oahP&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:8dffa7640644@kenketsu-bus
-DTSTAMP:20261105T172249Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 東急武蔵小山駅前ロータリー
-LOCATION:東京都品川区小山3‐4‐8
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ob0k&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/Ej9k4BighGUohmft6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ob0k&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:8607d349bbc2@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 大田区嶺町特別出張所
-LOCATION:東京都大田区田園調布本町7-1
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- oaz4&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/zNUguxEyVSKCKNSx7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oaz4&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:b7ac3969d747@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T003000Z
-DTEND:20261128T063000Z
-SUMMARY:献血バス イオンモール日の出
-LOCATION:東京都西多摩郡日の出町大字平井字三吉野桜木237
- -3
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
- 7uf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.g
- l/PmbFaNJjAyRv2zjV6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07p7uf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:5a4e83466477@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T010000Z
-DTEND:20261128T070000Z
-SUMMARY:献血バス 都営新宿線 瑞江駅
-LOCATION:東京都江戸川区瑞江2-2-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovZf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.
- gl/tKGTZ4jjUSp41jzG7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovZf&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:38267fbc807c@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T003000Z
-DTEND:20261128T063000Z
-SUMMARY:献血バス 光が丘公園 けやき広場
-LOCATION:東京都練馬区光が丘4-1-1
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
- ru7&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.g
- l/s6YQQ8onSRY76ycS7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oru7&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:984c56566bff@kenketsu-bus
-DTSTAMP:20261023T141343Z
-DTSTART:20261128T001000Z
-DTEND:20261128T040000Z
-SUMMARY:献血バス 大泉第二小学校
-LOCATION:東京都練馬区南大泉4-29-11
-DESCRIPTION:受付: 9:10~13:00\nWeb予約 (ラブラッド): https://www.ke
- nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007or7B&sy=2026&sm
- =11&sd=1&ey=2026&em=12&ed=31\n地図: https://maps.app.goo.gl/GDhRHkFe2pB4
- Xrow6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07or7B&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
 UID:5f950d4cdbf1@kenketsu-bus
@@ -4163,6 +4043,21 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
  03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ou81&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:7a58b6001c85@kenketsu-bus
+DTSTAMP:20261128T173103Z
+DTSTART:20261225T010000Z
+DTEND:20261225T073000Z
+SUMMARY:献血バス 東京品川病院 2号館講堂
+LOCATION:東京都品川区東大井6-3-22
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000001
+ iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/asvE4ozow8JVz2HdA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 01iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6e3df993f1@kenketsu-bus
