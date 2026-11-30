@@ -23,6 +23,20 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07otev&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:644cc0e0c005@kenketsu-bus
+DTSTAMP:20261130T024257Z
+DTSTART:20261211T005000Z
+DTEND:20261211T023000Z
+SUMMARY:献血バス 公立阿伎留医療センター
+LOCATION:東京都あきる野市引田78
+DESCRIPTION:受付: 9:50~11:30\nWeb予約 (ラブラッド): https://www.ke
+ nketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&pla
+ ceId=a0p0K000007ou90\n地図: https://maps.app.goo.gl/d4XhFje8jsR9iCk67\n
+ 出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p0K000007ou90
+END:VEVENT
+BEGIN:VEVENT
 UID:1be9f5cad3fd@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261223T010000Z

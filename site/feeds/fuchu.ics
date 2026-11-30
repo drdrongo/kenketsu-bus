@@ -140,6 +140,21 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ojmQ&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:1ef027d83cde@kenketsu-bus
+DTSTAMP:20261130T024257Z
+DTSTART:20261206T003000Z
+DTEND:20261206T063000Z
+SUMMARY:献血バス 日本中央競馬会 東京競馬場
+LOCATION:東京都府中市日吉町1-1
+DESCRIPTION:受付: 09:30~10:30 / 12:00~15:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ p6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/dr13Ts1sdxCrUeS96\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07p6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
 UID:4927d7bb7076@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261213T004000Z
@@ -166,6 +181,21 @@ DESCRIPTION:受付: 9:40~16:00\nWeb予約 (ラブラッド): https://www.ke
  dri7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ojmQ&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:d4dc4a0b1551@kenketsu-bus
+DTSTAMP:20261130T024257Z
+DTSTART:20261220T003000Z
+DTEND:20261220T063000Z
+SUMMARY:献血バス 日本中央競馬会 東京競馬場
+LOCATION:東京都府中市日吉町1-1
+DESCRIPTION:受付: 9:30~10:30 / 12:00~15:30\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
+ 6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
+ /dr13Ts1sdxCrUeS96\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07p6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
 UID:60ab33ac0804@kenketsu-bus

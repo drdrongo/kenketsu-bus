@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-11-30T02:47:42+09:00",
+ "updated_at": "2026-11-30T11:42:57+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -4168,6 +4168,27 @@
    "first_seen": "2026-10-23T23:13:43+09:00"
   },
   {
+   "id": "860081359c25",
+   "date": "2026-12-01",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "京王線南大沢駅",
+   "address": "東京都八王子市南大沢2-29",
+   "map": "https://maps.app.goo.gl/FS4gkFB3ByggntQM8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "68b81111df07",
    "date": "2026-12-01",
    "city": "多摩市",
@@ -4836,6 +4857,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "1ef027d83cde",
+   "date": "2026-12-06",
+   "city": "府中市",
+   "slug": "fuchu",
+   "venue": "日本中央競馬会 東京競馬場",
+   "address": "東京都府中市日吉町1-1",
+   "map": "https://maps.app.goo.gl/dr13Ts1sdxCrUeS96",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "09:30~10:30",
+    "12:00~15:30"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "10:30"
+    ],
+    [
+     "12:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "b03d1b68f2ad",
    "date": "2026-12-06",
    "city": "日の出町",
@@ -5258,6 +5305,27 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "644cc0e0c005",
+   "date": "2026-12-11",
+   "city": "あきる野市",
+   "slug": "akiruno",
+   "venue": "公立阿伎留医療センター",
+   "address": "東京都あきる野市引田78",
+   "map": "https://maps.app.goo.gl/d4XhFje8jsR9iCk67",
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007ou90",
+   "notes": [],
+   "hours": [
+    "9:50~11:30"
+   ],
+   "sessions": [
+    [
+     "09:50",
+     "11:30"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "567877def3bb",
    "date": "2026-12-11",
    "city": "三鷹市",
@@ -5334,6 +5402,32 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "af78349f672a",
+   "date": "2026-12-12",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "ヤオコー八王子並木町店",
+   "address": "東京都八王子市並木町35-1",
+   "map": "https://maps.app.goo.gl/7jfMgitr3sFnZ5127",
+   "reserve": "https://www.kenketsu.jp/ReservationByTypeConfirm?placeMst=a0p2x000000Jue5&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "9:30‐12:30",
+    "14:00‐15:30"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "19f033fa8cba",
@@ -5612,6 +5706,27 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "ccf854742afa",
+   "date": "2026-12-13",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "京王線南大沢駅",
+   "address": "東京都八王子市南大沢2-29",
+   "map": "https://maps.app.goo.gl/FS4gkFB3ByggntQM8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "49c5814f83a8",
    "date": "2026-12-13",
    "city": "台東区",
@@ -5855,6 +5970,48 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "47bc007d07ab",
+   "date": "2026-12-15",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "八王子税務署",
+   "address": "東京都八王子市明神町4-21-3",
+   "map": "https://maps.app.goo.gl/jBTYgCnXx7LTfHJ4A",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007or9b&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "9:30~11:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "11:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
+   "id": "28444fb40832",
+   "date": "2026-12-15",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "永生病院",
+   "address": "東京都八王子市椚田町583-15",
+   "map": "https://maps.app.goo.gl/9KamwHAmAT92mUm16",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007or9E&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "13:30~16:00"
+   ],
+   "sessions": [
+    [
+     "13:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "cbd0be5e28b0",
@@ -6357,6 +6514,27 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "5e714f5fb1b8",
+   "date": "2026-12-20",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "イーアス高尾駐車場",
+   "address": "東京都八王子市東浅川町550-1",
+   "map": "https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "e3e31754d9df",
    "date": "2026-12-20",
    "city": "墨田区",
@@ -6428,6 +6606,32 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "d4dc4a0b1551",
+   "date": "2026-12-20",
+   "city": "府中市",
+   "slug": "fuchu",
+   "venue": "日本中央競馬会 東京競馬場",
+   "address": "東京都府中市日吉町1-1",
+   "map": "https://maps.app.goo.gl/dr13Ts1sdxCrUeS96",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p6sj&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "9:30~10:30",
+    "12:00~15:30"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "10:30"
+    ],
+    [
+     "12:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "321800b73044",
@@ -6696,6 +6900,58 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "e5a261969063",
+   "date": "2026-12-23",
+   "city": "昭島市",
+   "slug": "akishima",
+   "venue": "昭島市役所",
+   "address": "東京都昭島市田中町1-17-1",
+   "map": "https://maps.app.goo.gl/3cELX7tS23J8VmVTA",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007osfW&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:45",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:45"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
+   "id": "7b53dae4ea82",
+   "date": "2026-12-24",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "八王子市役所",
+   "address": "東京都八王子市元本郷町3-24-1",
+   "map": "https://maps.app.goo.gl/bwCA2t9BKPsi6DueA",
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007pAkg",
+   "notes": [],
+   "hours": [
+    "10:00~12:30",
+    "13:45~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:45",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "60ab33ac0804",
    "date": "2026-12-24",
    "city": "府中市",
@@ -6767,6 +7023,27 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "d3f786056bd7",
+   "date": "2026-12-25",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "イーアス高尾駐車場",
+   "address": "東京都八王子市東浅川町550-1",
+   "map": "https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "7a58b6001c85",
@@ -7102,6 +7379,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "ed3149e015a1",
+   "date": "2026-12-27",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "八王子駅南口総合事務所",
+   "address": "東京都八王子市子安町4-7-1サザンスカイタワー八王子4階",
+   "map": "https://maps.app.goo.gl/Jtcu9eE6LMdb9Vhj9",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p6JQ&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:45",
+    "13:00~15:30"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:45"
+    ],
+    [
+     "13:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
    "id": "f343c41282eb",
    "date": "2026-12-27",
    "city": "北区",
@@ -7407,6 +7710,27 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "c0b605cadbba",
+   "date": "2026-12-30",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "京王線南大沢駅",
+   "address": "東京都八王子市南大沢2-29",
+   "map": "https://maps.app.goo.gl/FS4gkFB3ByggntQM8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "c8b3b00966df",
