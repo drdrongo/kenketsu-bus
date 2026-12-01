@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-11-30T11:42:57+09:00",
+ "updated_at": "2026-12-01T18:55:52+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5607,27 +5607,6 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
-   "id": "3b7cd1a0757c",
-   "date": "2026-12-12",
-   "city": "渋谷区",
-   "slug": "shibuya",
-   "venue": "フレンテ笹塚メルクマール広場",
-   "address": "東京都渋谷区笹塚1-47-1",
-   "map": "https://maps.app.goo.gl/v1CCpDcgbyTTASVu7",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000006wuLb&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "11:30~16:00"
-   ],
-   "sessions": [
-    [
-     "11:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
    "id": "b6705e819d2c",
    "date": "2026-12-12",
    "city": "葛飾区",
@@ -6521,7 +6500,7 @@
    "venue": "イーアス高尾駐車場",
    "address": "東京都八王子市東浅川町550-1",
    "map": "https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA",
-   "reserve": null,
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K00000Cojw1",
    "notes": [],
    "hours": [
     "11:30~16:00"
@@ -7032,7 +7011,7 @@
    "venue": "イーアス高尾駐車場",
    "address": "東京都八王子市東浅川町550-1",
    "map": "https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA",
-   "reserve": null,
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K00000Cojw1",
    "notes": [],
    "hours": [
     "11:30~16:00"

@@ -172,10 +172,12 @@ DTSTART:20261220T023000Z
 DTEND:20261220T070000Z
 SUMMARY:献血バス イーアス高尾駐車場
 LOCATION:東京都八王子市東浅川町550-1
-DESCRIPTION:受付: 11:30~16:00\n地図: https://maps.app.goo.gl/3Ua4wh5cuo
- xNqikXA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
- ml
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&pl
+ aceId=a0p0K00000Cojw1\n地図: https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA\n
+ 出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p0K00000Cojw1
 END:VEVENT
 BEGIN:VEVENT
 UID:7b53dae4ea82@kenketsu-bus
@@ -199,10 +201,12 @@ DTSTART:20261225T023000Z
 DTEND:20261225T070000Z
 SUMMARY:献血バス イーアス高尾駐車場
 LOCATION:東京都八王子市東浅川町550-1
-DESCRIPTION:受付: 11:30~16:00\n地図: https://maps.app.goo.gl/3Ua4wh5cuo
- xNqikXA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
- ml
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&pl
+ aceId=a0p0K00000Cojw1\n地図: https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA\n
+ 出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p0K00000Cojw1
 END:VEVENT
 BEGIN:VEVENT
 UID:33eb9c8b4cac@kenketsu-bus
