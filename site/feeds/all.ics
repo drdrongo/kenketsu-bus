@@ -3313,6 +3313,21 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZs&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:b7f463033d7b@kenketsu-bus
+DTSTAMP:20261202T065301Z
+DTSTART:20261213T010000Z
+DTEND:20261213T070000Z
+SUMMARY:献血バス 東急武蔵小山駅前ロータリー
+LOCATION:東京都品川区小山3‐4‐8
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/Ej9k4BighGUohmft6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
 UID:47461f5ef09e@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261213T010000Z
@@ -4319,6 +4334,21 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
  03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
  00JbU0&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:e357afa3f527@kenketsu-bus
+DTSTAMP:20261202T065301Z
+DTSTART:20261227T010000Z
+DTEND:20261227T070000Z
+SUMMARY:献血バス 東急武蔵小山駅前ロータリー
+LOCATION:東京都品川区小山3‐4‐8
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/Ej9k4BighGUohmft6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
 UID:04ada8240616@kenketsu-bus

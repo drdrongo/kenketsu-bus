@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-01T18:55:52+09:00",
+ "updated_at": "2026-12-02T15:53:01+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5727,6 +5727,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "b7f463033d7b",
+   "date": "2026-12-13",
+   "city": "品川区",
+   "slug": "shinagawa",
+   "venue": "東急武蔵小山駅前ロータリー",
+   "address": "東京都品川区小山3‐4‐8",
+   "map": "https://maps.app.goo.gl/Ej9k4BighGUohmft6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-02T15:53:01+09:00"
+  },
+  {
    "id": "47461f5ef09e",
    "date": "2026-12-13",
    "city": "大田区",
@@ -7408,6 +7434,32 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "e357afa3f527",
+   "date": "2026-12-27",
+   "city": "品川区",
+   "slug": "shinagawa",
+   "venue": "東急武蔵小山駅前ロータリー",
+   "address": "東京都品川区小山3‐4‐8",
+   "map": "https://maps.app.goo.gl/Ej9k4BighGUohmft6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-02T15:53:01+09:00"
   },
   {
    "id": "04ada8240616",
