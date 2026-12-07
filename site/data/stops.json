@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-05T02:55:40+09:00",
+ "updated_at": "2026-12-07T11:32:41+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5437,7 +5437,7 @@
    "venue": "JR赤羽駅東口",
    "address": "東京都北区赤羽1-1-1",
    "map": "https://maps.app.goo.gl/mnTxUJ5csBryFSrQ7",
-   "reserve": null,
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDS&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
    "notes": [],
    "hours": [
     "10:00~11:30",
