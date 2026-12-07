@@ -3109,14 +3109,14 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07olLO&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:7fda2c965395@kenketsu-bus
-DTSTAMP:20261126T185849Z
+UID:13d5a153333a@kenketsu-bus
+DTSTAMP:20261207T225033Z
 DTSTART:20261211T010000Z
 DTEND:20261211T073000Z
-SUMMARY:献血バス 東京科学大学病院
+SUMMARY:献血バス 東京科学大学病院 聖門内駐車場
 LOCATION:東京都文京区湯島1-5-45
 DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\n地図: https://maps.app.goo
- .gl/cVNEobYtFeeCeJBa6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m
+ .gl/xCsUuRW1hxMi5pv97\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m
  1_03_kenbus.html
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
@@ -4136,6 +4136,21 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
  03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
  01iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:32ee5895cbe4@kenketsu-bus
+DTSTAMP:20261207T225033Z
+DTSTART:20261225T010000Z
+DTEND:20261225T070000Z
+SUMMARY:献血バス 東西線西葛西駅 南口
+LOCATION:東京都江戸川区西葛西6-14
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/Asir7kT3hyr2wtqA7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6e3df993f1@kenketsu-bus

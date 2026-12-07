@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-07T11:32:41+09:00",
+ "updated_at": "2026-12-08T07:50:33+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5378,13 +5378,13 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
-   "id": "7fda2c965395",
+   "id": "13d5a153333a",
    "date": "2026-12-11",
    "city": "文京区",
    "slug": "bunkyo",
-   "venue": "東京科学大学病院",
+   "venue": "東京科学大学病院 聖門内駐車場",
    "address": "東京都文京区湯島1-5-45",
-   "map": "https://maps.app.goo.gl/cVNEobYtFeeCeJBa6",
+   "map": "https://maps.app.goo.gl/xCsUuRW1hxMi5pv97",
    "reserve": null,
    "notes": [],
    "hours": [
@@ -5401,7 +5401,7 @@
      "16:30"
     ]
    ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
+   "first_seen": "2026-12-08T07:50:33+09:00"
   },
   {
    "id": "af78349f672a",
@@ -7101,6 +7101,32 @@
     ]
    ],
    "first_seen": "2026-11-29T02:31:03+09:00"
+  },
+  {
+   "id": "32ee5895cbe4",
+   "date": "2026-12-25",
+   "city": "江戸川区",
+   "slug": "edogawa",
+   "venue": "東西線西葛西駅 南口",
+   "address": "東京都江戸川区西葛西6-14",
+   "map": "https://maps.app.goo.gl/Asir7kT3hyr2wtqA7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-08T07:50:33+09:00"
   },
   {
    "id": "0b6e3df993f1",
