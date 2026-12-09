@@ -268,4 +268,17 @@ DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:de4104a97757@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T003000Z
+DTEND:20270103T060000Z
+SUMMARY:献血バス 高尾599ミュージアム
+LOCATION:東京都八王子市高尾町2435-3
+DESCRIPTION:受付: 9:30~10:30 / 12:00~15:00\n※400mL献血にご協力い
+ ただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n地
+ 図: https://maps.app.goo.gl/ErTyGZ8tF1ELWf5SA\n出典: https://www.bs.jrc
+ .or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
 END:VCALENDAR

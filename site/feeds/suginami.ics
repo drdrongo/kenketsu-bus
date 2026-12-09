@@ -52,4 +52,32 @@ DESCRIPTION:受付: 10:00~14:00\nWeb予約 (ラブラッド): https://www.k
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07omMg&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:60a1b20d3e86@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270102T020000Z
+DTEND:20270102T063000Z
+SUMMARY:献血バス 大宮八幡宮 南参道
+LOCATION:東京都杉並区大宮2-3-1
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDQ&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/2XQXdPpSSZaMj
+ MKS6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oeDQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:8e67e966c7ce@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T020000Z
+DTEND:20270103T063000Z
+SUMMARY:献血バス 大宮八幡宮 南参道
+LOCATION:東京都杉並区大宮2-3-1
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDQ&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/2XQXdPpSSZaMj
+ MKS6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oeDQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -330,4 +330,49 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
  06Uru8&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:8456f8a93552@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270101T010000Z
+DTEND:20270101T070000Z
+SUMMARY:献血バス 大本山池上本門寺 仁王門脇
+LOCATION:東京都大田区池上1−1−1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /bwzQzLfRawASpwhz7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:4e6719d8b54e@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270102T010000Z
+DTEND:20270102T070000Z
+SUMMARY:献血バス 大本山池上本門寺 仁王門脇
+LOCATION:東京都大田区池上1−1−1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /bwzQzLfRawASpwhz7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef00d6e1203@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T010000Z
+DTEND:20270103T070000Z
+SUMMARY:献血バス 大本山池上本門寺 仁王門脇
+LOCATION:東京都大田区池上1−1−1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /bwzQzLfRawASpwhz7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -136,4 +136,46 @@ DESCRIPTION:受付: 9:30~11:30\n地図: https://maps.app.goo.gl/VwhbxRChkbH
  l
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
+BEGIN:VEVENT
+UID:12f206485f44@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270101T023000Z
+DTEND:20270101T070000Z
+SUMMARY:献血バス 浅草ビューホテルアネックス六区前
+LOCATION:東京都台東区浅草2-9-10
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/YD6zBM7puzDsM
+ tn1A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:efcad19621c5@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270102T023000Z
+DTEND:20270102T070000Z
+SUMMARY:献血バス 浅草ビューホテルアネックス六区前
+LOCATION:東京都台東区浅草2-9-10
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/YD6zBM7puzDsM
+ tn1A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:28f1178985b5@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T023000Z
+DTEND:20270103T070000Z
+SUMMARY:献血バス 浅草ビューホテルアネックス六区前
+LOCATION:東京都台東区浅草2-9-10
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/YD6zBM7puzDsM
+ tn1A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

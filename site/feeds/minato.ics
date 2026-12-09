@@ -193,4 +193,30 @@ DESCRIPTION:受付: 9:30~16:00\nWeb予約 (ラブラッド): https://www.ke
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oaaM&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:6220049cef67@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270102T010000Z
+DTEND:20270102T070000Z
+SUMMARY:献血バス 大本山増上寺 駐車場
+LOCATION:港区芝公園4-7-35
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n※400mL献血にご協力
+ いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n
+ 地図: https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9\n出典: https://www.bs.
+ jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0674f8ec21ef@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T010000Z
+DTEND:20270103T070000Z
+SUMMARY:献血バス 大本山増上寺 駐車場
+LOCATION:港区芝公園4-7-35
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n※400mL献血にご協力
+ いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n
+ 地図: https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9\n出典: https://www.bs.
+ jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
 END:VCALENDAR

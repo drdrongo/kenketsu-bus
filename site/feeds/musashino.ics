@@ -41,10 +41,10 @@ BEGIN:VEVENT
 UID:a5ce50460ca6@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261212T010000Z
-DTEND:20261212T073000Z
+DTEND:20261212T080000Z
 SUMMARY:献血バス 武蔵境駅南口
 LOCATION:東京都武蔵野市境南町2-1-12
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:30\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~12:00 / 13:30~17:00\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  odLC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/CNw5FeZN9V12bNa7A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_

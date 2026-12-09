@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-08T07:50:33+09:00",
+ "updated_at": "2026-12-09T14:44:23+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5540,7 +5540,7 @@
    "notes": [],
    "hours": [
     "10:00~12:00",
-    "13:30~16:30"
+    "13:30~17:00"
    ],
    "sessions": [
     [
@@ -5549,7 +5549,7 @@
     ],
     [
      "13:30",
-     "16:30"
+     "17:00"
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
@@ -5915,7 +5915,7 @@
    "notes": [],
    "hours": [
     "10:00~11:30",
-    "13:00~16:00"
+    "13:00~16:30"
    ],
    "sessions": [
     [
@@ -5924,7 +5924,7 @@
     ],
     [
      "13:00",
-     "16:00"
+     "16:30"
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
@@ -7866,6 +7866,531 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "12f206485f44",
+   "date": "2027-01-01",
+   "city": "台東区",
+   "slug": "taito",
+   "venue": "浅草ビューホテルアネックス六区前",
+   "address": "東京都台東区浅草2-9-10",
+   "map": "https://maps.app.goo.gl/YD6zBM7puzDsMtn1A",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "8456f8a93552",
+   "date": "2027-01-01",
+   "city": "大田区",
+   "slug": "ota",
+   "venue": "大本山池上本門寺 仁王門脇",
+   "address": "東京都大田区池上1−1−1",
+   "map": "https://maps.app.goo.gl/bwzQzLfRawASpwhz7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "df3ab83bd9cb",
+   "date": "2027-01-01",
+   "city": "葛飾区",
+   "slug": "katsushika",
+   "venue": "JR亀有駅南口",
+   "address": "東京都葛飾区亀有3-26-1",
+   "map": "https://maps.app.goo.gl/6gABKxV5do3gMLZ18",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007orv3&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "9:30~12:00",
+    "13:30~15:30"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "12:00"
+    ],
+    [
+     "13:30",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "9b537b304042",
+   "date": "2027-01-01",
+   "city": "足立区",
+   "slug": "adachi",
+   "venue": "東武線 西新井駅西口",
+   "address": "東京都足立区西新井栄町2-1-1",
+   "map": "https://maps.app.goo.gl/r4Et3zRmQUTxzDVX8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovZl&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~12:00",
+    "13:30~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "13:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "efcad19621c5",
+   "date": "2027-01-02",
+   "city": "台東区",
+   "slug": "taito",
+   "venue": "浅草ビューホテルアネックス六区前",
+   "address": "東京都台東区浅草2-9-10",
+   "map": "https://maps.app.goo.gl/YD6zBM7puzDsMtn1A",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "6ab0c3acffe4",
+   "date": "2027-01-02",
+   "city": "国立市",
+   "slug": "kunitachi",
+   "venue": "谷保天満宮前",
+   "address": "東京都国立市谷保5107-1",
+   "map": "https://maps.app.goo.gl/QpymSaZ1hqV5MJpu9",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "9:30~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "4e6719d8b54e",
+   "date": "2027-01-02",
+   "city": "大田区",
+   "slug": "ota",
+   "venue": "大本山池上本門寺 仁王門脇",
+   "address": "東京都大田区池上1−1−1",
+   "map": "https://maps.app.goo.gl/bwzQzLfRawASpwhz7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "60a1b20d3e86",
+   "date": "2027-01-02",
+   "city": "杉並区",
+   "slug": "suginami",
+   "venue": "大宮八幡宮 南参道",
+   "address": "東京都杉並区大宮2-3-1",
+   "map": "https://maps.app.goo.gl/2XQXdPpSSZaMjMKS6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:00~15:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "8db062274aa0",
+   "date": "2027-01-02",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "明治神宮前",
+   "address": "東京都渋谷区代々木神園町1-1",
+   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "6220049cef67",
+   "date": "2027-01-02",
+   "city": "港区",
+   "slug": "minato",
+   "venue": "大本山増上寺 駐車場",
+   "address": "港区芝公園4-7-35",
+   "map": "https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "199e69eb0065",
+   "date": "2027-01-02",
+   "city": "葛飾区",
+   "slug": "katsushika",
+   "venue": "JR亀有駅南口",
+   "address": "東京都葛飾区亀有3-26-1",
+   "map": "https://maps.app.goo.gl/6gABKxV5do3gMLZ18",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007orv3&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "9:30~12:00",
+    "13:30~15:30"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "12:00"
+    ],
+    [
+     "13:30",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "1c8e5a5514b3",
+   "date": "2027-01-02",
+   "city": "西東京市",
+   "slug": "nishitokyo",
+   "venue": "東伏見小学校(東伏見稲荷神社横)",
+   "address": "東京都西東京市東伏見6-1-28",
+   "map": "https://maps.app.goo.gl/j2fdwdpoQbBV7M879",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "9:30~11:45",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "11:45"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "de4104a97757",
+   "date": "2027-01-03",
+   "city": "八王子市",
+   "slug": "hachioji",
+   "venue": "高尾599ミュージアム",
+   "address": "東京都八王子市高尾町2435-3",
+   "map": "https://maps.app.goo.gl/ErTyGZ8tF1ELWf5SA",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "9:30~10:30",
+    "12:00~15:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "10:30"
+    ],
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "28f1178985b5",
+   "date": "2027-01-03",
+   "city": "台東区",
+   "slug": "taito",
+   "venue": "浅草ビューホテルアネックス六区前",
+   "address": "東京都台東区浅草2-9-10",
+   "map": "https://maps.app.goo.gl/YD6zBM7puzDsMtn1A",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "efeb14e7f369",
+   "date": "2027-01-03",
+   "city": "国立市",
+   "slug": "kunitachi",
+   "venue": "谷保天満宮前",
+   "address": "東京都国立市谷保5107-1",
+   "map": "https://maps.app.goo.gl/QpymSaZ1hqV5MJpu9",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "9:30~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "8ef00d6e1203",
+   "date": "2027-01-03",
+   "city": "大田区",
+   "slug": "ota",
+   "venue": "大本山池上本門寺 仁王門脇",
+   "address": "東京都大田区池上1−1−1",
+   "map": "https://maps.app.goo.gl/bwzQzLfRawASpwhz7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "8e67e966c7ce",
+   "date": "2027-01-03",
+   "city": "杉並区",
+   "slug": "suginami",
+   "venue": "大宮八幡宮 南参道",
+   "address": "東京都杉並区大宮2-3-1",
+   "map": "https://maps.app.goo.gl/2XQXdPpSSZaMjMKS6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:00~15:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "c71a8c0f65d7",
+   "date": "2027-01-03",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "明治神宮前",
+   "address": "東京都渋谷区代々木神園町1-1",
+   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "0674f8ec21ef",
+   "date": "2027-01-03",
+   "city": "港区",
+   "slug": "minato",
+   "venue": "大本山増上寺 駐車場",
+   "address": "港区芝公園4-7-35",
+   "map": "https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "82a894e343fa",
+   "date": "2027-01-03",
+   "city": "西東京市",
+   "slug": "nishitokyo",
+   "venue": "東伏見小学校(東伏見稲荷神社横)",
+   "address": "東京都西東京市東伏見6-1-28",
+   "map": "https://maps.app.goo.gl/j2fdwdpoQbBV7M879",
+   "reserve": null,
+   "notes": [
+    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+   ],
+   "hours": [
+    "9:30~11:45",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "09:30",
+     "11:45"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "520c3ba2ca90",
+   "date": "2027-01-03",
+   "city": "足立区",
+   "slug": "adachi",
+   "venue": "東武線 西新井駅西口",
+   "address": "東京都足立区西新井栄町2-1-1",
+   "map": "https://maps.app.goo.gl/r4Et3zRmQUTxzDVX8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovZl&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~12:00",
+    "13:30~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "13:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-09T14:44:23+09:00"
   }
  ]
 }

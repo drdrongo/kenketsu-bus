@@ -19,4 +19,32 @@ DESCRIPTION:受付: 12:00~16:30\n地図: https://maps.app.goo.gl/SiQKy8pbHy
  ml
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
+BEGIN:VEVENT
+UID:8db062274aa0@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270102T010000Z
+DTEND:20270102T070000Z
+SUMMARY:献血バス 明治神宮前
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/L6CX6F8QwVUvD
+ Q929\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:c71a8c0f65d7@kenketsu-bus
+DTSTAMP:20261209T054423Z
+DTSTART:20270103T010000Z
+DTEND:20270103T070000Z
+SUMMARY:献血バス 明治神宮前
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/L6CX6F8QwVUvD
+ Q929\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR
