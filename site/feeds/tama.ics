@@ -56,11 +56,11 @@ BEGIN:VEVENT
 UID:a40b501dde20@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261219T010000Z
-DTEND:20261219T070000Z
+DTEND:20261219T073000Z
 SUMMARY:献血バス 多摩センター駅前
 LOCATION:東京都多摩市落合1-46-1パルテノン大通り・ココリ
  ア横
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  p7XM&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/3MocMxGEqyho3QCV9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_

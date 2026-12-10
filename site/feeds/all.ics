@@ -3387,11 +3387,11 @@ BEGIN:VEVENT
 UID:5253b6911fa5@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261213T003000Z
-DTEND:20261213T063000Z
+DTEND:20261213T070000Z
 SUMMARY:献血バス イオンモール日の出
 LOCATION:東京都西多摩郡日の出町大字平井字三吉野桜木237
  -3
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
+DESCRIPTION:受付: 9:30~11:30 / 13:00~16:00\nWeb予約 (ラブラッド): 
  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
  7uf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
  /PmbFaNJjAyRv2zjV6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
@@ -3463,10 +3463,10 @@ BEGIN:VEVENT
 UID:7f67d448187e@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261213T010000Z
-DTEND:20261213T070000Z
+DTEND:20261213T073000Z
 SUMMARY:献血バス カインズ青梅インター店
 LOCATION:東京都青梅市新町6-9-4
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:30\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  oxBN&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/ZDUsYUis3B1zoTvp9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
@@ -3684,11 +3684,11 @@ BEGIN:VEVENT
 UID:a40b501dde20@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261219T010000Z
-DTEND:20261219T070000Z
+DTEND:20261219T073000Z
 SUMMARY:献血バス 多摩センター駅前
 LOCATION:東京都多摩市落合1-46-1パルテノン大通り・ココリ
  ア横
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  p7XM&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/3MocMxGEqyho3QCV9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
@@ -3715,11 +3715,11 @@ BEGIN:VEVENT
 UID:22a37ce1438c@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261219T003000Z
-DTEND:20261219T063000Z
+DTEND:20261219T070000Z
 SUMMARY:献血バス イオンモール日の出
 LOCATION:東京都西多摩郡日の出町大字平井字三吉野桜木237
  -3
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
+DESCRIPTION:受付: 9:30~11:30 / 13:00~16:00\nWeb予約 (ラブラッド): 
  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
  7uf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
  /PmbFaNJjAyRv2zjV6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
@@ -3731,10 +3731,10 @@ BEGIN:VEVENT
 UID:3431af96a974@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261219T010000Z
-DTEND:20261219T070000Z
+DTEND:20261219T073000Z
 SUMMARY:献血バス イオンモール多摩平の森
 LOCATION:東京都日野市多摩平2-4-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  ovSf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/rwANXK358otarHCt6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
