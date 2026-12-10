@@ -20,6 +20,18 @@ DESCRIPTION:受付: 12:00~16:30\n地図: https://maps.app.goo.gl/SiQKy8pbHy
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
 BEGIN:VEVENT
+UID:c430b46e8b67@kenketsu-bus
+DTSTAMP:20261210T000301Z
+DTSTART:20261212T023000Z
+DTEND:20261212T070000Z
+SUMMARY:献血バス 【中止】フレンテ笹塚メルクマール広場
+LOCATION:東京都渋谷区笹塚1-47-1
+DESCRIPTION:受付: 11:30~16:00\n【注意】都合により中止になり
+ ました。\n地図: https://maps.app.goo.gl/yr41JPjjxEhSa8fM6\n出典: h
+ ttps://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
 UID:8db062274aa0@kenketsu-bus
 DTSTAMP:20261209T054423Z
 DTSTART:20270102T010000Z

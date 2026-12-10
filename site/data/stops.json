@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-09T14:44:23+09:00",
+ "updated_at": "2026-12-10T09:03:01+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -5631,6 +5631,29 @@
     ]
    ],
    "first_seen": "2026-11-27T03:58:49+09:00"
+  },
+  {
+   "id": "c430b46e8b67",
+   "date": "2026-12-12",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "【中止】フレンテ笹塚メルクマール広場",
+   "address": "東京都渋谷区笹塚1-47-1",
+   "map": "https://maps.app.goo.gl/yr41JPjjxEhSa8fM6",
+   "reserve": null,
+   "notes": [
+    "【注意】都合により中止になりました。"
+   ],
+   "hours": [
+    "11:30~16:00"
+   ],
+   "sessions": [
+    [
+     "11:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-10T09:03:01+09:00"
   },
   {
    "id": "b6705e819d2c",
