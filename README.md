@@ -1,5 +1,7 @@
 # 献血バス Tokyo
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=tokyo-blood-donation-buses)
+
 When and where the Red Cross blood donation bus stops in Tokyo, in a form that is easy to read and easy to put in a calendar.
 
 **Site:** https://drdrongo.github.io/kenketsu-bus/
