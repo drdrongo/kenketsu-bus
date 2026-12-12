@@ -198,10 +198,10 @@ BEGIN:VEVENT
 UID:f712b4f7e8ba@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261220T010000Z
-DTEND:20261220T070000Z
+DTEND:20261220T073000Z
 SUMMARY:献血バス トピレックプラザ南砂イオン正面
 LOCATION:東京都江東区南砂6-7-15
-DESCRIPTION:受付: 10:00~13:00 / 14:15~16:00\nWeb予約 (ラブラッド):
+DESCRIPTION:受付: 10:00~13:00 / 14:15~16:30\nWeb予約 (ラブラッド):
   https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
  osi4&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
  l/moTm4w1mBB7RLpWn7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
