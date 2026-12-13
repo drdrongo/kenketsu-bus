@@ -186,51 +186,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:30c8e69cfaf5@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261212T010000Z
-DTEND:20261212T070000Z
-SUMMARY:献血バス アリオ葛西店 正面出入り口横
-LOCATION:東京都江戸川区東葛西9-3-3
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- or7v&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/KPaosNgWRvUNmDAr6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07or7v&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:418e7c738fb9@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261212T010000Z
-DTEND:20261212T073000Z
-SUMMARY:献血バス 東西線西葛西駅 南口
-LOCATION:東京都江戸川区西葛西6-14
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/Asir7kT3hyr2wtqA7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovZh&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:281f7dbd7f08@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261212T010000Z
-DTEND:20261212T070000Z
-SUMMARY:献血バス 都営新宿線 瑞江駅
-LOCATION:東京都江戸川区瑞江2-2-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovZf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/sKANbGj6mcj7z6JF9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovZf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:f12883787e29@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261213T010000Z

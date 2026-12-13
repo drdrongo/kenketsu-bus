@@ -109,21 +109,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:af78349f672a@kenketsu-bus
-DTSTAMP:20261130T024257Z
-DTSTART:20261212T003000Z
-DTEND:20261212T063000Z
-SUMMARY:献血バス ヤオコー八王子並木町店
-LOCATION:東京都八王子市並木町35-1
-DESCRIPTION:受付: 9:30‐12:30 / 14:00‐15:30\nWeb予約 (ラブラッ
- ド): https://www.kenketsu.jp/ReservationByTypeConfirm?placeMst=a0p2x00000
- 0Jue5&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.
- gl/7jfMgitr3sFnZ5127\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1
- _03_kenbus.html
-URL:https://www.kenketsu.jp/ReservationByTypeConfirm?placeMst=a0p2x000000Ju
- e5&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:ccf854742afa@kenketsu-bus
 DTSTAMP:20261130T024257Z
 DTSTART:20261213T023000Z
