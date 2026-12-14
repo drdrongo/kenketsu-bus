@@ -225,6 +225,38 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  0FvNb6&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:55e3104f48a7@kenketsu-bus
+DTSTAMP:20261214T093046Z
+DTSTART:20261222T010000Z
+DTEND:20261222T070000Z
+SUMMARY:献血バス 明治安田生命保険相互会社 新東陽町ビ
+ ル 正面玄関
+LOCATION:江東区東陽2-2-11
+DESCRIPTION:受付: 10:00-11:30 / 13:00-16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/QvL8M7aMvBVt7Eeg8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb1c6fdc6c0@kenketsu-bus
+DTSTAMP:20261214T093046Z
+DTSTART:20261223T010000Z
+DTEND:20261223T070000Z
+SUMMARY:献血バス 明治安田生命保険相互会社 新東陽町ビ
+ ル 正面玄関
+LOCATION:江東区東陽2-2-11
+DESCRIPTION:受付: 10:00-11:30 / 13:00-16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/QvL8M7aMvBVt7Eeg8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
 UID:0b6e3df993f1@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261225T010000Z
@@ -238,5 +270,20 @@ DESCRIPTION:受付: 10:00~11:15 / 12:45~16:30\nWeb予約 (ラブラッド):
  03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07p4lC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
+UID:06ec31fd8e5d@kenketsu-bus
+DTSTAMP:20261214T093046Z
+DTSTART:20261229T010000Z
+DTEND:20261229T070000Z
+SUMMARY:献血バス カメイドクロック(カメクロプラザ)
+LOCATION:東京都江東区亀戸6-31-6
+DESCRIPTION:受付: 10:00-11:00 / 12:30-16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS000001
+ pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31\n地図: https://maps.app.
+ goo.gl/RrumFnLbaZNPrpxM7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/plac
+ e/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS0000
+ 01pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31
 END:VEVENT
 END:VCALENDAR

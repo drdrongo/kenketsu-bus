@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-14T09:51:57+09:00",
+ "updated_at": "2026-12-14T18:30:46+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6553,6 +6553,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "55e3104f48a7",
+   "date": "2026-12-22",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "明治安田生命保険相互会社 新東陽町ビル 正面玄関",
+   "address": "江東区東陽2-2-11",
+   "map": "https://maps.app.goo.gl/QvL8M7aMvBVt7Eeg8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00-11:30",
+    "13:00-16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-14T18:30:46+09:00"
+  },
+  {
    "id": "4bf876cdf8b6",
    "date": "2026-12-22",
    "city": "町田市",
@@ -6671,6 +6697,32 @@
     ]
    ],
    "first_seen": "2026-11-30T11:42:57+09:00"
+  },
+  {
+   "id": "4eb1c6fdc6c0",
+   "date": "2026-12-23",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "明治安田生命保険相互会社 新東陽町ビル 正面玄関",
+   "address": "江東区東陽2-2-11",
+   "map": "https://maps.app.goo.gl/QvL8M7aMvBVt7Eeg8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00-11:30",
+    "13:00-16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-14T18:30:46+09:00"
   },
   {
    "id": "7b53dae4ea82",
@@ -7511,6 +7563,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "06ec31fd8e5d",
+   "date": "2026-12-29",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "カメイドクロック(カメクロプラザ)",
+   "address": "東京都江東区亀戸6-31-6",
+   "map": "https://maps.app.goo.gl/RrumFnLbaZNPrpxM7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS000001pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00-11:00",
+    "12:30-16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:00"
+    ],
+    [
+     "12:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-14T18:30:46+09:00"
+  },
+  {
    "id": "c0b605cadbba",
    "date": "2026-12-30",
    "city": "八王子市",
@@ -7710,11 +7788,9 @@
    "slug": "kunitachi",
    "venue": "谷保天満宮前",
    "address": "東京都国立市谷保5107-1",
-   "map": "https://maps.app.goo.gl/QpymSaZ1hqV5MJpu9",
-   "reserve": null,
-   "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
-   ],
+   "map": "https://maps.app.goo.gl/XkLppttC6ZZvgUBK7",
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p2x000006EwCo",
+   "notes": [],
    "hours": [
     "9:30~11:30",
     "13:00~16:00"
@@ -7809,7 +7885,7 @@
    "map": "https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9",
    "reserve": null,
    "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+    "★400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
    ],
    "hours": [
     "10:00~11:30",
@@ -7861,10 +7937,8 @@
    "venue": "東伏見小学校(東伏見稲荷神社横)",
    "address": "東京都西東京市東伏見6-1-28",
    "map": "https://maps.app.goo.gl/j2fdwdpoQbBV7M879",
-   "reserve": null,
-   "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
-   ],
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007or97",
+   "notes": [],
    "hours": [
     "9:30~11:45",
     "13:00~16:00"
@@ -7889,10 +7963,8 @@
    "venue": "高尾599ミュージアム",
    "address": "東京都八王子市高尾町2435-3",
    "map": "https://maps.app.goo.gl/ErTyGZ8tF1ELWf5SA",
-   "reserve": null,
-   "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
-   ],
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p2x000001VozA",
+   "notes": [],
    "hours": [
     "9:30~10:30",
     "12:00~15:00"
@@ -7937,11 +8009,9 @@
    "slug": "kunitachi",
    "venue": "谷保天満宮前",
    "address": "東京都国立市谷保5107-1",
-   "map": "https://maps.app.goo.gl/QpymSaZ1hqV5MJpu9",
-   "reserve": null,
-   "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
-   ],
+   "map": "https://maps.app.goo.gl/XkLppttC6ZZvgUBK7",
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p2x000006EwCo",
+   "notes": [],
    "hours": [
     "9:30~11:30",
     "13:00~16:00"
@@ -8062,10 +8132,8 @@
    "venue": "東伏見小学校(東伏見稲荷神社横)",
    "address": "東京都西東京市東伏見6-1-28",
    "map": "https://maps.app.goo.gl/j2fdwdpoQbBV7M879",
-   "reserve": null,
-   "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
-   ],
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007or97",
+   "notes": [],
    "hours": [
     "9:30~11:45",
     "13:00~16:00"

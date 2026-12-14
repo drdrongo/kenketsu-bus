@@ -62,11 +62,13 @@ DTSTART:20270102T003000Z
 DTEND:20270102T070000Z
 SUMMARY:献血バス 東伏見小学校(東伏見稲荷神社横)
 LOCATION:東京都西東京市東伏見6-1-28
-DESCRIPTION:受付: 9:30~11:45 / 13:00~16:00\n※400mL献血にご協力い
- ただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n地
- 図: https://maps.app.goo.gl/j2fdwdpoQbBV7M879\n出典: https://www.bs.jrc
- .or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 9:30~11:45 / 13:00~16:00\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=
+ prefecture&placeId=a0p0K000007or97\n地図: https://maps.app.goo.gl/j2fdwd
+ poQbBV7M879\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbu
+ s.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p0K000007or97
 END:VEVENT
 BEGIN:VEVENT
 UID:82a894e343fa@kenketsu-bus
@@ -75,10 +77,12 @@ DTSTART:20270103T003000Z
 DTEND:20270103T070000Z
 SUMMARY:献血バス 東伏見小学校(東伏見稲荷神社横)
 LOCATION:東京都西東京市東伏見6-1-28
-DESCRIPTION:受付: 9:30~11:45 / 13:00~16:00\n※400mL献血にご協力い
- ただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n地
- 図: https://maps.app.goo.gl/j2fdwdpoQbBV7M879\n出典: https://www.bs.jrc
- .or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 9:30~11:45 / 13:00~16:00\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=
+ prefecture&placeId=a0p0K000007or97\n地図: https://maps.app.goo.gl/j2fdwd
+ poQbBV7M879\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbu
+ s.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p0K000007or97
 END:VEVENT
 END:VCALENDAR

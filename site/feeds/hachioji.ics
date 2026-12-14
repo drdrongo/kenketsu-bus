@@ -260,10 +260,12 @@ DTSTART:20270103T003000Z
 DTEND:20270103T060000Z
 SUMMARY:献血バス 高尾599ミュージアム
 LOCATION:東京都八王子市高尾町2435-3
-DESCRIPTION:受付: 9:30~10:30 / 12:00~15:00\n※400mL献血にご協力い
- ただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n地
- 図: https://maps.app.goo.gl/ErTyGZ8tF1ELWf5SA\n出典: https://www.bs.jrc
- .or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 9:30~10:30 / 12:00~15:00\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=
+ prefecture&placeId=a0p2x000001VozA\n地図: https://maps.app.goo.gl/ErTyGZ
+ 8tF1ELWf5SA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbu
+ s.html
+URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
+ om=prefecture&placeId=a0p2x000001VozA
 END:VEVENT
 END:VCALENDAR
