@@ -4470,6 +4470,21 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07pAYz&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:f52790183c4b@kenketsu-bus
+DTSTAMP:20261215T063559Z
+DTSTART:20261230T010000Z
+DTEND:20261230T070000Z
+SUMMARY:献血バス アリオ葛西 正面出入り口横
+LOCATION:東京都江戸川区東葛西9-3-3
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ or7v&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
+ l/KPaosNgWRvUNmDAr6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
+ 03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07or7v&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
+END:VEVENT
+BEGIN:VEVENT
 UID:12f206485f44@kenketsu-bus
 DTSTAMP:20261209T054423Z
 DTSTART:20270101T023000Z
@@ -4737,7 +4752,7 @@ DTSTART:20270103T010000Z
 DTEND:20270103T070000Z
 SUMMARY:献血バス 大本山増上寺 駐車場
 LOCATION:港区芝公園4-7-35
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n※400mL献血にご協力
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n★400mL献血にご協力
  いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!\n
  地図: https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9\n出典: https://www.bs.
  jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
@@ -4772,5 +4787,20 @@ DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
  3_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZl&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:b27f065fc362@kenketsu-bus
+DTSTAMP:20261215T063559Z
+DTSTART:20270104T010000Z
+DTEND:20270104T070000Z
+SUMMARY:献血バス 明治神宮前
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /L6CX6F8QwVUvDQ929\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
 END:VCALENDAR

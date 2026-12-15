@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-14T18:30:46+09:00",
+ "updated_at": "2026-12-15T15:35:59+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -7662,6 +7662,32 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "f52790183c4b",
+   "date": "2026-12-30",
+   "city": "江戸川区",
+   "slug": "edogawa",
+   "venue": "アリオ葛西 正面出入り口横",
+   "address": "東京都江戸川区東葛西9-3-3",
+   "map": "https://maps.app.goo.gl/KPaosNgWRvUNmDAr6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007or7v&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~12:00",
+    "13:30~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "13:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-15T15:35:59+09:00"
+  },
+  {
    "id": "12f206485f44",
    "date": "2027-01-01",
    "city": "台東区",
@@ -8106,7 +8132,7 @@
    "map": "https://maps.app.goo.gl/CvtGzmMZkFqu3Y4b9",
    "reserve": null,
    "notes": [
-    "※400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
+    "★400mL献血にご協力いただいた方に干支ぬいぐるみ(ひつじ)をプレゼント!"
    ],
    "hours": [
     "10:00~11:30",
@@ -8175,6 +8201,32 @@
     ]
    ],
    "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "b27f065fc362",
+   "date": "2027-01-04",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "明治神宮前",
+   "address": "東京都渋谷区代々木神園町1-1",
+   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-15T15:35:59+09:00"
   }
  ]
 }
