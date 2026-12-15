@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-15T15:35:59+09:00",
+ "updated_at": "2026-12-16T00:24:48+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6605,6 +6605,27 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "b9f4f7b0599d",
+   "date": "2026-12-22",
+   "city": "足立区",
+   "slug": "adachi",
+   "venue": "北千住駅東口ロータリー",
+   "address": "東京都足立区千住旭町4-6",
+   "map": "https://maps.app.goo.gl/CYYyaQ2gVVVyJcy56",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000ImrL&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "12:00~16:30"
+   ],
+   "sessions": [
+    [
+     "12:00",
+     "16:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T00:24:48+09:00"
+  },
+  {
    "id": "1be9f5cad3fd",
    "date": "2026-12-23",
    "city": "あきる野市",
@@ -7511,6 +7532,27 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
+   "id": "4ef2701cdabe",
+   "date": "2026-12-29",
+   "city": "墨田区",
+   "slug": "sumida",
+   "venue": "両国国技館",
+   "address": "東京都墨田区横網1-3-28",
+   "map": "https://maps.app.goo.gl/52dS534yY9ETPxWo8",
+   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007out1&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "11:00-15:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T00:24:48+09:00"
+  },
+  {
    "id": "b70e829959b8",
    "date": "2026-12-29",
    "city": "日の出町",
@@ -7587,6 +7629,27 @@
     ]
    ],
    "first_seen": "2026-12-14T18:30:46+09:00"
+  },
+  {
+   "id": "518ca3aa1e14",
+   "date": "2026-12-29",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "防災公園 南口(都側)",
+   "address": "東京都江東区有明3-8-35",
+   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:00~16:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "16:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T00:24:48+09:00"
   },
   {
    "id": "c0b605cadbba",
@@ -7686,6 +7749,27 @@
     ]
    ],
    "first_seen": "2026-12-15T15:35:59+09:00"
+  },
+  {
+   "id": "45c95df630cd",
+   "date": "2026-12-30",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "防災公園 南口(都側)",
+   "address": "東京都江東区有明3-8-35",
+   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:00~16:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "16:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T00:24:48+09:00"
   },
   {
    "id": "12f206485f44",
@@ -8201,32 +8285,6 @@
     ]
    ],
    "first_seen": "2026-12-09T14:44:23+09:00"
-  },
-  {
-   "id": "b27f065fc362",
-   "date": "2027-01-04",
-   "city": "渋谷区",
-   "slug": "shibuya",
-   "venue": "明治神宮前",
-   "address": "東京都渋谷区代々木神園町1-1",
-   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-15T15:35:59+09:00"
   }
  ]
 }

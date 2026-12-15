@@ -286,4 +286,28 @@ DESCRIPTION:受付: 10:00-11:00 / 12:30-16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS0000
  01pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:518ca3aa1e14@kenketsu-bus
+DTSTAMP:20261215T152448Z
+DTSTART:20261229T020000Z
+DTEND:20261229T073000Z
+SUMMARY:献血バス 防災公園 南口(都側)
+LOCATION:東京都江東区有明3-8-35
+DESCRIPTION:受付: 11:00~16:30\n地図: https://maps.app.goo.gl/uakXMrwvJY
+ iUQExS8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
+ ml
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:45c95df630cd@kenketsu-bus
+DTSTAMP:20261215T152448Z
+DTSTART:20261230T020000Z
+DTEND:20261230T073000Z
+SUMMARY:献血バス 防災公園 南口(都側)
+LOCATION:東京都江東区有明3-8-35
+DESCRIPTION:受付: 11:00~16:30\n地図: https://maps.app.goo.gl/uakXMrwvJY
+ iUQExS8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
+ ml
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
 END:VCALENDAR

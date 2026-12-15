@@ -59,19 +59,4 @@ DESCRIPTION:受付: 10:00~16:00\nWeb予約 (ラブラッド): https://www.k
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
-BEGIN:VEVENT
-UID:b27f065fc362@kenketsu-bus
-DTSTAMP:20261215T063559Z
-DTSTART:20270104T010000Z
-DTEND:20270104T070000Z
-SUMMARY:献血バス 明治神宮前
-LOCATION:東京都渋谷区代々木神園町1-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
- /L6CX6F8QwVUvDQ929\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
- 3_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
-END:VEVENT
 END:VCALENDAR
