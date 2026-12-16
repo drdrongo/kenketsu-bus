@@ -226,4 +226,18 @@ DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZl&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
+BEGIN:VEVENT
+UID:6b499b5d012b@kenketsu-bus
+DTSTAMP:20261216T041811Z
+DTSTART:20270104T020000Z
+DTEND:20270104T063000Z
+SUMMARY:献血バス 西新井大師 大型バス専用駐車場
+LOCATION:東京都足立区西新井6-1-21
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007pBQk&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/B2oT25rJhyQsD
+ fik7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07pBQk&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

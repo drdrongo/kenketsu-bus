@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-16T00:24:48+09:00",
+ "updated_at": "2026-12-16T13:18:11+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -7772,6 +7772,32 @@
    "first_seen": "2026-12-16T00:24:48+09:00"
   },
   {
+   "id": "65abe0756311",
+   "date": "2026-12-31",
+   "city": "大田区",
+   "slug": "ota",
+   "venue": "蒲田駅西口",
+   "address": "東京都大田区西蒲田7-68先",
+   "map": "https://maps.app.goo.gl/oZszRvU6tvvfYQTg9",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007obOv&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
    "id": "12f206485f44",
    "date": "2027-01-01",
    "city": "台東区",
@@ -8285,6 +8311,152 @@
     ]
    ],
    "first_seen": "2026-12-09T14:44:23+09:00"
+  },
+  {
+   "id": "80cf732371de",
+   "date": "2027-01-04",
+   "city": "府中市",
+   "slug": "fuchu",
+   "venue": "大國魂神社境内",
+   "address": "東京都府中市宮町3-1",
+   "map": "https://maps.app.goo.gl/nLaEVWNb9rqsGbe99",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007orud&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "5a3f7868afac",
+   "date": "2027-01-04",
+   "city": "杉並区",
+   "slug": "suginami",
+   "venue": "大宮八幡宮 南参道",
+   "address": "東京都杉並区大宮2-3-1",
+   "map": "https://maps.app.goo.gl/2XQXdPpSSZaMjMKS6",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oeDQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:00~15:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "b27f065fc362",
+   "date": "2027-01-04",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "明治神宮前",
+   "address": "東京都渋谷区代々木神園町1-1",
+   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "6b499b5d012b",
+   "date": "2027-01-04",
+   "city": "足立区",
+   "slug": "adachi",
+   "venue": "西新井大師 大型バス専用駐車場",
+   "address": "東京都足立区西新井6-1-21",
+   "map": "https://maps.app.goo.gl/B2oT25rJhyQsDfik7",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007pBQk&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "11:00~15:30"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "113a89804c21",
+   "date": "2027-01-05",
+   "city": "府中市",
+   "slug": "fuchu",
+   "venue": "大國魂神社境内",
+   "address": "東京都府中市宮町3-1",
+   "map": "https://maps.app.goo.gl/nLaEVWNb9rqsGbe99",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007orud&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "878bae09e936",
+   "date": "2027-01-05",
+   "city": "渋谷区",
+   "slug": "shibuya",
+   "venue": "明治神宮前",
+   "address": "東京都渋谷区代々木神園町1-1",
+   "map": "https://maps.app.goo.gl/L6CX6F8QwVUvDQ929",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-16T13:18:11+09:00"
   }
  ]
 }
