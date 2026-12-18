@@ -287,27 +287,68 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS0000
  01pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:518ca3aa1e14@kenketsu-bus
-DTSTAMP:20261215T152448Z
+UID:49d661370b41@kenketsu-bus
+DTSTAMP:20261218T154453Z
 DTSTART:20261229T020000Z
 DTEND:20261229T073000Z
-SUMMARY:献血バス 防災公園 南口(都側)
-LOCATION:東京都江東区有明3-8-35
-DESCRIPTION:受付: 11:00~16:30\n地図: https://maps.app.goo.gl/uakXMrwvJY
- iUQExS8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
- ml
+SUMMARY:献血バス 花の広場
+LOCATION:東京都江東区有明3丁目7-7
+DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
+ より早く受付を終了させていただく場合がございます
+ 。\n地図: https://maps.app.goo.gl/V9tDvHhicZA9hwyMA\n出典: https://ww
+ w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
 BEGIN:VEVENT
-UID:45c95df630cd@kenketsu-bus
-DTSTAMP:20261215T152448Z
+UID:47f72078549e@kenketsu-bus
+DTSTAMP:20261218T154453Z
+DTSTART:20261229T020000Z
+DTEND:20261229T070000Z
+SUMMARY:献血バス 防災公園 南口
+LOCATION:東京都江東区有明3-8-35
+DESCRIPTION:受付: 11:00~16:00 ※当日の来場状況により、予定
+ より早く受付を終了させていただく場合がございます
+ 。\n地図: https://maps.app.goo.gl/uakXMrwvJYiUQExS8\n出典: https://ww
+ w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f7e540c2c7ce@kenketsu-bus
+DTSTAMP:20261218T154453Z
 DTSTART:20261230T020000Z
 DTEND:20261230T073000Z
-SUMMARY:献血バス 防災公園 南口(都側)
+SUMMARY:献血バス 花の広場
+LOCATION:東京都江東区有明3丁目7-7
+DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
+ より早く受付を終了させていただく場合がございます
+ 。\n地図: https://maps.app.goo.gl/V9tDvHhicZA9hwyMA\n出典: https://ww
+ w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a89c0521b701@kenketsu-bus
+DTSTAMP:20261218T154453Z
+DTSTART:20261230T020000Z
+DTEND:20261230T070000Z
+SUMMARY:献血バス 防災公園 南口
 LOCATION:東京都江東区有明3-8-35
-DESCRIPTION:受付: 11:00~16:30\n地図: https://maps.app.goo.gl/uakXMrwvJY
- iUQExS8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
- ml
+DESCRIPTION:受付: 11:00~16:00 ※当日の来場状況により、予定
+ より早く受付を終了させていただく場合がございます
+ 。\n地図: https://maps.app.goo.gl/uakXMrwvJYiUQExS8\n出典: https://ww
+ w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d11257bcc5@kenketsu-bus
+DTSTAMP:20261218T154453Z
+DTSTART:20261231T020000Z
+DTEND:20261231T073000Z
+SUMMARY:献血バス 花の広場
+LOCATION:東京都江東区有明3丁目7-7
+DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
+ より早く受付を終了させていただく場合がございます
+ 。\n地図: https://maps.app.goo.gl/V9tDvHhicZA9hwyMA\n出典: https://ww
+ w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
 END:VCALENDAR

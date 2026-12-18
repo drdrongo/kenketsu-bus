@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-16T13:18:11+09:00",
+ "updated_at": "2026-12-19T00:44:53+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -7631,17 +7631,17 @@
    "first_seen": "2026-12-14T18:30:46+09:00"
   },
   {
-   "id": "518ca3aa1e14",
+   "id": "49d661370b41",
    "date": "2026-12-29",
    "city": "江東区",
    "slug": "koto",
-   "venue": "防災公園 南口(都側)",
-   "address": "東京都江東区有明3-8-35",
-   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "venue": "花の広場",
+   "address": "東京都江東区有明3丁目7-7",
+   "map": "https://maps.app.goo.gl/V9tDvHhicZA9hwyMA",
    "reserve": null,
    "notes": [],
    "hours": [
-    "11:00~16:30"
+    "11:00~16:30 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
    ],
    "sessions": [
     [
@@ -7649,7 +7649,28 @@
      "16:30"
     ]
    ],
-   "first_seen": "2026-12-16T00:24:48+09:00"
+   "first_seen": "2026-12-19T00:44:53+09:00"
+  },
+  {
+   "id": "47f72078549e",
+   "date": "2026-12-29",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "防災公園 南口",
+   "address": "東京都江東区有明3-8-35",
+   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:00~16:00 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-19T00:44:53+09:00"
   },
   {
    "id": "c0b605cadbba",
@@ -7751,17 +7772,17 @@
    "first_seen": "2026-12-15T15:35:59+09:00"
   },
   {
-   "id": "45c95df630cd",
+   "id": "f7e540c2c7ce",
    "date": "2026-12-30",
    "city": "江東区",
    "slug": "koto",
-   "venue": "防災公園 南口(都側)",
-   "address": "東京都江東区有明3-8-35",
-   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "venue": "花の広場",
+   "address": "東京都江東区有明3丁目7-7",
+   "map": "https://maps.app.goo.gl/V9tDvHhicZA9hwyMA",
    "reserve": null,
    "notes": [],
    "hours": [
-    "11:00~16:30"
+    "11:00~16:30 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
    ],
    "sessions": [
     [
@@ -7769,7 +7790,28 @@
      "16:30"
     ]
    ],
-   "first_seen": "2026-12-16T00:24:48+09:00"
+   "first_seen": "2026-12-19T00:44:53+09:00"
+  },
+  {
+   "id": "a89c0521b701",
+   "date": "2026-12-30",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "防災公園 南口",
+   "address": "東京都江東区有明3-8-35",
+   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:00~16:00 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-19T00:44:53+09:00"
   },
   {
    "id": "65abe0756311",
@@ -7796,6 +7838,27 @@
     ]
    ],
    "first_seen": "2026-12-16T13:18:11+09:00"
+  },
+  {
+   "id": "f1d11257bcc5",
+   "date": "2026-12-31",
+   "city": "江東区",
+   "slug": "koto",
+   "venue": "花の広場",
+   "address": "東京都江東区有明3丁目7-7",
+   "map": "https://maps.app.goo.gl/V9tDvHhicZA9hwyMA",
+   "reserve": null,
+   "notes": [],
+   "hours": [
+    "11:00~16:30 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
+   ],
+   "sessions": [
+    [
+     "11:00",
+     "16:30"
+    ]
+   ],
+   "first_seen": "2026-12-19T00:44:53+09:00"
   },
   {
    "id": "12f206485f44",
