@@ -128,21 +128,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZk&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:68183e1fa566@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261219T010000Z
-DTEND:20261219T070000Z
-SUMMARY:献血バス JR新小岩駅
-LOCATION:東京都葛飾区新小岩1-47
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovZk&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/DVy6Y4XPconMQxVy5\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovZk&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:829f634a53cf@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261226T003000Z
