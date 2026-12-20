@@ -138,21 +138,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  093NQ8&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:609b4066562d@kenketsu-bus
-DTSTAMP:20261214T005157Z
-DTSTART:20261220T010000Z
-DTEND:20261220T073000Z
-SUMMARY:献血バス 綾瀬駅東口 都立東綾瀬公園ハト広場横
-LOCATION:足立区東綾瀬3-10-20
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- orv4&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/pVG2Bhx9DPUhrL8j7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07orv4&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:b9f4f7b0599d@kenketsu-bus
 DTSTAMP:20261215T152448Z
 DTSTART:20261222T030000Z

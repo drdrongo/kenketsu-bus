@@ -108,21 +108,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oru7&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:82bfbe48dcf3@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261220T003000Z
-DTEND:20261220T063000Z
-SUMMARY:献血バス 光が丘公園 売店パークス前
-LOCATION:東京都練馬区光が丘4-1-1
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
- ru7&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
- /s6YQQ8onSRY76ycS7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
- 3_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oru7&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:d1058a479731@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261226T010000Z

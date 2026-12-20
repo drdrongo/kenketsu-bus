@@ -151,20 +151,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07or9E&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:5e714f5fb1b8@kenketsu-bus
-DTSTAMP:20261130T024257Z
-DTSTART:20261220T023000Z
-DTEND:20261220T070000Z
-SUMMARY:献血バス イーアス高尾駐車場
-LOCATION:東京都八王子市東浅川町550-1
-DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
- enketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&pl
- aceId=a0p0K00000Cojw1\n地図: https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA\n
- 出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
- om=prefecture&placeId=a0p0K00000Cojw1
-END:VEVENT
-BEGIN:VEVENT
 UID:7b53dae4ea82@kenketsu-bus
 DTSTAMP:20261130T024257Z
 DTSTART:20261224T010000Z

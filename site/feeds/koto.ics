@@ -195,36 +195,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oxt1&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:f712b4f7e8ba@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261220T010000Z
-DTEND:20261220T073000Z
-SUMMARY:献血バス トピレックプラザ南砂イオン正面
-LOCATION:東京都江東区南砂6-7-15
-DESCRIPTION:受付: 10:00~13:00 / 14:15~16:30\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- osi4&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/moTm4w1mBB7RLpWn7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07osi4&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:6666549abd64@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261220T003000Z
-DTEND:20261220T063000Z
-SUMMARY:献血バス 東京都立木場公園
-LOCATION:東京都江東区平野4-6-1
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K00000Fv
- Nb6&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
- /FDeyJuAxpx2bh9QEA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
- 3_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 0FvNb6&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:55e3104f48a7@kenketsu-bus
 DTSTAMP:20261214T093046Z
 DTSTART:20261222T010000Z
