@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-21T00:14:23+09:00",
+ "updated_at": "2026-12-22T03:55:03+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6032,48 +6032,6 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
-   "id": "24d4ec4ce86c",
-   "date": "2026-12-21",
-   "city": "江戸川区",
-   "slug": "edogawa",
-   "venue": "小岩警察署",
-   "address": "東京都江戸川区東小岩6-9-17",
-   "map": "https://maps.app.goo.gl/shjmDmBMAtvcoAzK8",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p2cb&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "9:30~12:00"
-   ],
-   "sessions": [
-    [
-     "09:30",
-     "12:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "6e66830de642",
-   "date": "2026-12-21",
-   "city": "江戸川区",
-   "slug": "edogawa",
-   "venue": "興産信用金庫江戸川支店",
-   "address": "東京都江戸川区西一之江3-1-17",
-   "map": "https://maps.app.goo.gl/htBxtivhtysVyD5T6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000004iwWK&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "14:30~16:00"
-   ],
-   "sessions": [
-    [
-     "14:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
    "id": "55e3104f48a7",
    "date": "2026-12-22",
    "city": "江東区",
@@ -7855,16 +7813,16 @@
    "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K000007or97",
    "notes": [],
    "hours": [
-    "9:30~11:45",
-    "13:00~16:00"
+    "9:30~11:30",
+    "13:30~16:00"
    ],
    "sessions": [
     [
      "09:30",
-     "11:45"
+     "11:30"
     ],
     [
-     "13:00",
+     "13:30",
      "16:00"
     ]
    ],

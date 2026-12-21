@@ -3502,34 +3502,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07pAYz&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:24d4ec4ce86c@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261221T003000Z
-DTEND:20261221T030000Z
-SUMMARY:献血バス 小岩警察署
-LOCATION:東京都江戸川区東小岩6-9-17
-DESCRIPTION:受付: 9:30~12:00\nWeb予約 (ラブラッド): https://www.ke
- nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p2cb&sy=2026&sm
- =12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/shjmDmBMAtvco
- AzK8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07p2cb&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:6e66830de642@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261221T053000Z
-DTEND:20261221T070000Z
-SUMMARY:献血バス 興産信用金庫江戸川支店
-LOCATION:東京都江戸川区西一之江3-1-17
-DESCRIPTION:受付: 14:30~16:00\nWeb予約 (ラブラッド): https://www.k
- enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000004iwWK&sy=2026&s
- m=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/htBxtivhtysV
- yD5T6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
- 04iwWK&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:55e3104f48a7@kenketsu-bus
 DTSTAMP:20261214T093046Z
 DTSTART:20261222T010000Z
@@ -4593,7 +4565,7 @@ DTSTART:20270103T003000Z
 DTEND:20270103T070000Z
 SUMMARY:献血バス 東伏見小学校(東伏見稲荷神社横)
 LOCATION:東京都西東京市東伏見6-1-28
-DESCRIPTION:受付: 9:30~11:45 / 13:00~16:00\nWeb予約 (ラブラッド): 
+DESCRIPTION:受付: 9:30~11:30 / 13:30~16:00\nWeb予約 (ラブラッド): 
  https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=
  prefecture&placeId=a0p0K000007or97\n地図: https://maps.app.goo.gl/j2fdwd
  poQbBV7M879\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbu
