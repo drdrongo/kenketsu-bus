@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-22T03:55:03+09:00",
+ "updated_at": "2026-12-23T01:43:18+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6056,32 +6056,6 @@
     ]
    ],
    "first_seen": "2026-12-14T18:30:46+09:00"
-  },
-  {
-   "id": "4bf876cdf8b6",
-   "date": "2026-12-22",
-   "city": "町田市",
-   "slug": "machida",
-   "venue": "町田市役所",
-   "address": "東京都町田市森野2-2-22",
-   "map": "https://maps.app.goo.gl/gVfeqgZe3jw2V6CR8",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oshS&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:45",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:45"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
    "id": "b9f4f7b0599d",
