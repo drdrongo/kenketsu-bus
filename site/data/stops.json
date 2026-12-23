@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-23T01:43:18+09:00",
+ "updated_at": "2026-12-24T01:35:41+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6077,100 +6077,6 @@
     ]
    ],
    "first_seen": "2026-12-16T00:24:48+09:00"
-  },
-  {
-   "id": "1be9f5cad3fd",
-   "date": "2026-12-23",
-   "city": "あきる野市",
-   "slug": "akiruno",
-   "venue": "あきる野市役所",
-   "address": "東京都あきる野市二宮350",
-   "map": "https://maps.app.goo.gl/y9d1TVizCA924PAw9",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007osgN&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:00",
-    "12:15~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:00"
-    ],
-    [
-     "12:15",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "0c062663d19f",
-   "date": "2026-12-23",
-   "city": "台東区",
-   "slug": "taito",
-   "venue": "警視庁 下谷警察署",
-   "address": "東京都台東区下谷3-15-9",
-   "map": "https://maps.app.goo.gl/VwhbxRChkbHpHmA26",
-   "reserve": null,
-   "notes": [],
-   "hours": [
-    "9:30~11:30"
-   ],
-   "sessions": [
-    [
-     "09:30",
-     "11:30"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "cfc5727aa6ce",
-   "date": "2026-12-23",
-   "city": "新宿区",
-   "slug": "shinjuku",
-   "venue": "東京都赤十字血液センター 2階",
-   "address": "東京都新宿区若松町12-2",
-   "map": "https://maps.app.goo.gl/aFTJh83tNK37qVsR7",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oopT&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "9:30~16:30"
-   ],
-   "sessions": [
-    [
-     "09:30",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "e5a261969063",
-   "date": "2026-12-23",
-   "city": "昭島市",
-   "slug": "akishima",
-   "venue": "昭島市役所",
-   "address": "東京都昭島市田中町1-17-1",
-   "map": "https://maps.app.goo.gl/3cELX7tS23J8VmVTA",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007osfW&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:45",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:45"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-30T11:42:57+09:00"
   },
   {
    "id": "4eb1c6fdc6c0",

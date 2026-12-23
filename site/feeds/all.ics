@@ -3532,62 +3532,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
  00ImrL&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:1be9f5cad3fd@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261223T010000Z
-DTEND:20261223T070000Z
-SUMMARY:献血バス あきる野市役所
-LOCATION:東京都あきる野市二宮350
-DESCRIPTION:受付: 10:00~11:00 / 12:15~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- osgN&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/y9d1TVizCA924PAw9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07osgN&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:0c062663d19f@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261223T003000Z
-DTEND:20261223T023000Z
-SUMMARY:献血バス 警視庁 下谷警察署
-LOCATION:東京都台東区下谷3-15-9
-DESCRIPTION:受付: 9:30~11:30\n地図: https://maps.app.goo.gl/VwhbxRChkbH
- pHmA26\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.htm
- l
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-END:VEVENT
-BEGIN:VEVENT
-UID:cfc5727aa6ce@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261223T003000Z
-DTEND:20261223T073000Z
-SUMMARY:献血バス 東京都赤十字血液センター 2階
-LOCATION:東京都新宿区若松町12-2
-DESCRIPTION:受付: 9:30~16:30\nWeb予約 (ラブラッド): https://www.ke
- nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oopT&sy=2026&sm
- =12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/aFTJh83tNK37q
- VsR7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oopT&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:e5a261969063@kenketsu-bus
-DTSTAMP:20261130T024257Z
-DTSTART:20261223T010000Z
-DTEND:20261223T070000Z
-SUMMARY:献血バス 昭島市役所
-LOCATION:東京都昭島市田中町1-17-1
-DESCRIPTION:受付: 10:00~11:45 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- osfW&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/3cELX7tS23J8VmVTA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07osfW&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:4eb1c6fdc6c0@kenketsu-bus
 DTSTAMP:20261214T093046Z
 DTSTART:20261223T010000Z

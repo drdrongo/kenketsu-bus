@@ -52,20 +52,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oaq9&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:cfc5727aa6ce@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261223T003000Z
-DTEND:20261223T073000Z
-SUMMARY:献血バス 東京都赤十字血液センター 2階
-LOCATION:東京都新宿区若松町12-2
-DESCRIPTION:受付: 9:30~16:30\nWeb予約 (ラブラッド): https://www.ke
- nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oopT&sy=2026&sm
- =12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/aFTJh83tNK37q
- VsR7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oopT&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:db9340ee0eb9@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261224T003000Z
