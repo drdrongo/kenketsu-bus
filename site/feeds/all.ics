@@ -4860,10 +4860,13 @@ DTSTART:20270110T010000Z
 DTEND:20270110T070000Z
 SUMMARY:献血バス JR赤羽駅東口
 LOCATION:東京都北区赤羽1-1-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n地図: https://maps.app.goo
- .gl/mnTxUJ5csBryFSrQ7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m
- 1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oeDS&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /mnTxUJ5csBryFSrQ7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oeDS&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
 BEGIN:VEVENT
 UID:648c8c4f5bf2@kenketsu-bus
@@ -5125,10 +5128,28 @@ DTSTART:20270111T010000Z
 DTEND:20270111T070000Z
 SUMMARY:献血バス 北千住駅東口ロータリー
 LOCATION:東京都足立区千住旭町4-6
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n地図: https://maps.app.goo
- .gl/CYYyaQ2gVVVyJcy56\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m
- 1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000
+ ImrL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /CYYyaQ2gVVVyJcy56\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00ImrL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:076ec4200dd9@kenketsu-bus
+DTSTAMP:20261224T162822Z
+DTSTART:20270111T010000Z
+DTEND:20270111T070000Z
+SUMMARY:献血バス 東武線 竹ノ塚駅 東口
+LOCATION:足立区竹ノ塚6-6-1
+DESCRIPTION:受付: 10:00-11:30 / 13:00-16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ovZm&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /svuw6itAUXiPq97S6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ovZm&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
 BEGIN:VEVENT
 UID:ded3e5a73abd@kenketsu-bus
@@ -6361,10 +6382,13 @@ DTSTART:20270130T010000Z
 DTEND:20270130T070000Z
 SUMMARY:献血バス 北千住駅東口ロータリー
 LOCATION:東京都足立区千住旭町4-6
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\n地図: https://maps.app.goo
- .gl/CYYyaQ2gVVVyJcy56\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m
- 1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000
+ ImrL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /CYYyaQ2gVVVyJcy56\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00ImrL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
 BEGIN:VEVENT
 UID:dbaa4c073b95@kenketsu-bus
