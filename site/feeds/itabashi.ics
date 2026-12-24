@@ -79,4 +79,48 @@ DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ourp&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:de9ed4cee92a@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270109T003000Z
+DTEND:20270109T063000Z
+SUMMARY:献血バス 上板橋体育館
+LOCATION:東京都板橋区桜川1-3-1
+DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000002y
+ ojT&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/
+ F1unGcN6LNBzZ9X3A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03
+ _kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 02yojT&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:e2241c26d9b5@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270110T003000Z
+DTEND:20270110T043000Z
+SUMMARY:献血バス 都立浮間公園 入口広場
+LOCATION:東京都板橋区舟渡2-15-1
+DESCRIPTION:受付: 9:30~13:30\nWeb予約 (ラブラッド): https://www.ke
+ nketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000K3Pa&sy=2027&sm
+ =1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/63Jw7XcwJqBhFm
+ iT8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00K3Pa&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:fad3032bd567@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270116T010000Z
+DTEND:20270116T070000Z
+SUMMARY:献血バス イオン板橋店 立体駐車場入口前
+LOCATION:東京都板橋区徳丸2-6-1
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ozTe&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /B4SVaFSpPNCJWLQy8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ozTe&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

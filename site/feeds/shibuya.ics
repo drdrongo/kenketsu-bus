@@ -89,4 +89,108 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
 END:VEVENT
+BEGIN:VEVENT
+UID:a74c61824fcc@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270106T010000Z
+DTEND:20270106T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f9bcade210@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270107T010000Z
+DTEND:20270107T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:77e2230f4158@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270108T010000Z
+DTEND:20270108T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:46c85bbd6766@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270109T010000Z
+DTEND:20270109T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:5120efee97b5@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270110T010000Z
+DTEND:20270110T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:b9226a073a61@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270111T010000Z
+DTEND:20270111T070000Z
+SUMMARY:献血バス 明治神宮
+LOCATION:東京都渋谷区代々木神園町1-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /cNZWeK9ETa15fAp27\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaff&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:c9c5afb1187b@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270131T023000Z
+DTEND:20270131T063000Z
+SUMMARY:献血バス 東京キリストの協会 サブホール
+LOCATION:東京都渋谷区富ケ谷1-30-17
+DESCRIPTION:受付: 11:30~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oap6&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/EPvJ4xTZSXV8L
+ 4b6A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oap6&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

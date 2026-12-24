@@ -109,4 +109,34 @@ DESCRIPTION:受付: 9:30~14:00\n地図: https://maps.app.goo.gl/rjbsBPNr94N
  l
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
+BEGIN:VEVENT
+UID:f04f6c67a714@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270128T010000Z
+DTEND:20270128T070000Z
+SUMMARY:献血バス 調布駅前広場
+LOCATION:東京都調布市小島町2-60
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ocxR&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /kaNQnM9h5T2vrNPG6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ocxR&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:8dbfad99670c@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270129T010000Z
+DTEND:20270129T070000Z
+SUMMARY:献血バス 調布駅前広場
+LOCATION:東京都調布市小島町2-60
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ocxR&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /kaNQnM9h5T2vrNPG6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ocxR&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

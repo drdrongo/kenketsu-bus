@@ -7,4 +7,48 @@ X-WR-CALNAME:献血バス 町田市
 X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a2db82ca586f@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270126T010000Z
+DTEND:20270126T070000Z
+SUMMARY:献血バス 町田市役所
+LOCATION:東京都町田市森野2-2-22
+DESCRIPTION:受付: 10:00~11:45 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oshS&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /gVfeqgZe3jw2V6CR8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oshS&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:40798d9b82b5@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270130T023000Z
+DTEND:20270130T064500Z
+SUMMARY:献血バス ぽっぽ町田
+LOCATION:東京都町田市原町田4-10-20
+DESCRIPTION:受付: 11:30~15:45\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007otT9&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/vuwRYFTU8HMXU
+ FZb9\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07otT9&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6d93d7da16@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270131T010000Z
+DTEND:20270131T070000Z
+SUMMARY:献血バス ミスターマックス町田多摩境SC
+LOCATION:東京都町田市小山ヶ丘6-1-10
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000
+ I88N&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /xa4Uteq4ougRTupb6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 00I88N&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -85,4 +85,61 @@ DESCRIPTION:受付: 9:30~11:30 / 13:30~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
  om=prefecture&placeId=a0p0K000007or97
 END:VEVENT
+BEGIN:VEVENT
+UID:7d5941aa6f1d@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270109T020000Z
+DTEND:20270109T063000Z
+SUMMARY:献血バス 田無神社
+LOCATION:東京都西東京市田無町3-7-4
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000009TN4R&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/sCpHJXrQ3hpqT
+ wiC7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 09TN4R&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3b2dbddaa9@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270110T020000Z
+DTEND:20270110T063000Z
+SUMMARY:献血バス 田無神社
+LOCATION:東京都西東京市田無町3-7-4
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000009TN4R&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/sCpHJXrQ3hpqT
+ wiC7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 09TN4R&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:34b1f47c3546@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270111T020000Z
+DTEND:20270111T063000Z
+SUMMARY:献血バス 田無神社
+LOCATION:東京都西東京市田無町3-7-4
+DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000009TN4R&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/sCpHJXrQ3hpqT
+ wiC7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 09TN4R&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:3efc1d672b72@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270124T010000Z
+DTEND:20270124T070000Z
+SUMMARY:献血バス コーナン西東京田無店 1階駐車場
+LOCATION:東京都西東京市西原町4-2-8
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000003
+ OFu3&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /CmGkipRyxgmNs1fV6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 03OFu3&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

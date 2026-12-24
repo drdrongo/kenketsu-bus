@@ -68,4 +68,19 @@ DESCRIPTION:受付: 11:30‐16:00\nWeb予約 (ラブラッド): https://www
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07276g&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:05c8c47dacce@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270113T003000Z
+DTEND:20270113T070000Z
+SUMMARY:献血バス 小金井市役所
+LOCATION:東京都小金井市本町6-6-3
+DESCRIPTION:受付: 9:30~11:30 / 13:00~16:00\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
+ fEG&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/
+ jJ27v6n3QevhvPq46\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03
+ _kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ofEG&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

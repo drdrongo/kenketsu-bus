@@ -141,4 +141,64 @@ DESCRIPTION:受付: 11:00~15:30\nWeb予約 (ラブラッド): https://www.k
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
  03OGM7&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:f65d653e881e@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270122T003000Z
+DTEND:20270122T063000Z
+SUMMARY:献血バス 警視庁 世田谷警察署
+LOCATION:東京都世田谷区三軒茶屋2-4
+DESCRIPTION:受付: 9:30~12:00 / 13:30~15:30\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
+ AtU&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/
+ VYTWe6e2wL8XQ3VNA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03
+ _kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07pAtU&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:0004bc9a3a65@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270124T013000Z
+DTEND:20270124T073000Z
+SUMMARY:献血バス 三軒茶屋ふれあい広場
+LOCATION:東京都世田谷区太子堂2-17-1
+DESCRIPTION:受付: 10:30~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ow9U&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /UL1595DXUQHzCRbT6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ow9U&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:46be1fc415f2@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270129T010000Z
+DTEND:20270129T070000Z
+SUMMARY:献血バス 砧総合支所
+LOCATION:東京都世田谷区成城6-2-1
+DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oapB&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /WGyXmunkWi4pGQE46\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oapB&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca3ee3f166f@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270130T003000Z
+DTEND:20270130T063000Z
+SUMMARY:献血バス 希望ヶ丘団地
+LOCATION:東京都世田谷区船橋6-26-1
+DESCRIPTION:受付: 9:30~12:00 / 13:30~15:30\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000001h
+ 8TY&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/
+ YJZ9Vxy8v5VSEZj2A\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03
+ _kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
+ 01h8TY&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -321,4 +321,34 @@ DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
  w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
+BEGIN:VEVENT
+UID:6eea1ac23107@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270119T010000Z
+DTEND:20270119T070000Z
+SUMMARY:献血バス 江東区文化センター 2階展示室
+LOCATION:東京都江東区東陽4-11-3
+DESCRIPTION:受付: 10:00~12:30 / 14:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ ourL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /QewN4AMVJAb87UuZ6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07ourL&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:4f681ab438f5@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270123T003000Z
+DTEND:20270123T063000Z
+SUMMARY:献血バス 富岡八幡宮
+LOCATION:東京都江東区富岡1ー20ー3
+DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
+ https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
+ qOA&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/
+ VgDiiX8LwwbatQKTA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03
+ _kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oqOA&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

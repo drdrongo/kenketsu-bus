@@ -49,4 +49,36 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\n地図: https://maps.app.goo
  1_03_kenbus.html
 URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
+BEGIN:VEVENT
+UID:09d64974ddf3@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270106T010000Z
+DTEND:20270106T070000Z
+SUMMARY:献血バス 文京シビックセンター 1階ギャラリーシ
+ ビック
+LOCATION:東京都文京区春日1-16-21
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ otS6&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /kUnVHLveUDET6pqa6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07otS6&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:396cb2992cdb@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270125T010000Z
+DTEND:20270125T070000Z
+SUMMARY:献血バス 文化シヤッター株式会社 BXビル2階ホワ
+ イエ
+LOCATION:東京都文京区西片1-17-3
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oxtQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /uKWVoZuebZaFvsbM7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oxtQ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -65,4 +65,79 @@ DESCRIPTION:受付: 9:30~16:30\nWeb予約 (ラブラッド): https://www.ke
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oopT&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:e5adcd7b6a92@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270121T010000Z
+DTEND:20270121T073000Z
+SUMMARY:献血バス 新宿区役所 本庁舎 5階 大会議室
+LOCATION:東京都新宿区歌舞伎町1-4-1
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaU5&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /yteK58Vnsj3f7jWA7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaU5&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:99f9ac1fd4f9@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270126T010000Z
+DTEND:20270126T073000Z
+SUMMARY:献血バス 東京都庁 第二本庁舎 1階 二庁ホール
+LOCATION:東京都新宿区西新宿2-8-1
+DESCRIPTION:受付: 10:00~11:00 / 12:30~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /574DpvqjcEwM2qGJ8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:730706476adb@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270127T010000Z
+DTEND:20270127T073000Z
+SUMMARY:献血バス 東京都庁 第二本庁舎 1階 二庁ホール
+LOCATION:東京都新宿区西新宿2-8-1
+DESCRIPTION:受付: 10:00~11:00 / 12:30~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /574DpvqjcEwM2qGJ8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:f4cc5a1ea7e4@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270128T010000Z
+DTEND:20270128T073000Z
+SUMMARY:献血バス 東京都庁 第二本庁舎 1階 二庁ホール
+LOCATION:東京都新宿区西新宿2-8-1
+DESCRIPTION:受付: 10:00~11:00 / 12:30~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /574DpvqjcEwM2qGJ8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:6efbd5265911@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270129T010000Z
+DTEND:20270129T073000Z
+SUMMARY:献血バス 東京都庁 第二本庁舎 1階 二庁ホール
+LOCATION:東京都新宿区西新宿2-8-1
+DESCRIPTION:受付: 10:00~11:00 / 12:30~16:30\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /574DpvqjcEwM2qGJ8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oaQt&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

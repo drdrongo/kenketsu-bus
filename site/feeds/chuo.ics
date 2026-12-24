@@ -94,4 +94,62 @@ DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07p9cY&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
+BEGIN:VEVENT
+UID:aa03e1005d36@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270120T023000Z
+DTEND:20270120T070000Z
+SUMMARY:献血バス 晴海アイランドトリトンスクエア
+LOCATION:中央区晴海1ー8ー12
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007obDW&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/DZb3sSFHXS6om
+ YUk7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07obDW&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:bd9334386fd7@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270121T023000Z
+DTEND:20270121T070000Z
+SUMMARY:献血バス 晴海アイランドトリトンスクエア
+LOCATION:中央区晴海1ー8ー12
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007obDW&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/DZb3sSFHXS6om
+ YUk7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07obDW&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:2220153932d0@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270122T023000Z
+DTEND:20270122T070000Z
+SUMMARY:献血バス 晴海アイランドトリトンスクエア
+LOCATION:中央区晴海1ー8ー12
+DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007obDW&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/DZb3sSFHXS6om
+ YUk7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07obDW&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
+UID:4e144740cf02@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270129T010000Z
+DTEND:20270129T070000Z
+SUMMARY:献血バス 鳥居薬品株式会社
+LOCATION:東京都中央区日本橋本町3-4-1トリイ日本橋ビル南
+ 側路上
+DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
+  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
+ oahm&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl
+ /hKBKPVCMcsk2CJQC8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
+ 3_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07oahm&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
 END:VCALENDAR

@@ -37,4 +37,16 @@ DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07otUE&sy=2026&sm=10&sd=1&ey=2026&em=11&ed=30
 END:VEVENT
+BEGIN:VEVENT
+UID:d93ddd6f8c0e@kenketsu-bus
+DTSTAMP:20261224T012831Z
+DTSTART:20270109T023000Z
+DTEND:20270109T070000Z
+SUMMARY:献血バス 国分寺駅南口
+LOCATION:東京都国分寺市南町3-20
+DESCRIPTION:受付: 11:30~16:00\n地図: https://maps.app.goo.gl/AyB6CUKrVV
+ urf6xW7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
+ ml
+URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+END:VEVENT
 END:VCALENDAR
