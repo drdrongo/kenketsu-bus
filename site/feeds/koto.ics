@@ -227,21 +227,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oqO3&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:0b6e3df993f1@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261225T010000Z
-DTEND:20261225T073000Z
-SUMMARY:献血バス がん研有明病院
-LOCATION:東京都江東区有明3-8-31
-DESCRIPTION:受付: 10:00~11:15 / 12:45~16:30\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- p4lC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/Z8gMwSfiNXdJyNibA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07p4lC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:06ec31fd8e5d@kenketsu-bus
 DTSTAMP:20261214T093046Z
 DTSTART:20261229T010000Z

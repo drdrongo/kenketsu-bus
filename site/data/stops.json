@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-25T10:19:38+09:00",
+ "updated_at": "2026-12-26T01:33:37+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6204,53 +6204,6 @@
    "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
-   "id": "d3f786056bd7",
-   "date": "2026-12-25",
-   "city": "八王子市",
-   "slug": "hachioji",
-   "venue": "イーアス高尾駐車場",
-   "address": "東京都八王子市東浅川町550-1",
-   "map": "https://maps.app.goo.gl/3Ua4wh5cuoxNqikXA",
-   "reserve": "https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&placeId=a0p0K00000Cojw1",
-   "notes": [],
-   "hours": [
-    "11:30~16:00"
-   ],
-   "sessions": [
-    [
-     "11:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-30T11:42:57+09:00"
-  },
-  {
-   "id": "7a58b6001c85",
-   "date": "2026-12-25",
-   "city": "品川区",
-   "slug": "shinagawa",
-   "venue": "東京品川病院 2号館講堂",
-   "address": "東京都品川区東大井6-3-22",
-   "map": "https://maps.app.goo.gl/asvE4ozow8JVz2HdA",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000001iM4f&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:30"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-11-29T02:31:03+09:00"
-  },
-  {
    "id": "32ee5895cbe4",
    "date": "2026-12-25",
    "city": "江戸川区",
@@ -6275,32 +6228,6 @@
     ]
    ],
    "first_seen": "2026-12-08T07:50:33+09:00"
-  },
-  {
-   "id": "0b6e3df993f1",
-   "date": "2026-12-25",
-   "city": "江東区",
-   "slug": "koto",
-   "venue": "がん研有明病院",
-   "address": "東京都江東区有明3-8-31",
-   "map": "https://maps.app.goo.gl/Z8gMwSfiNXdJyNibA",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p4lC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:15",
-    "12:45~16:30"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:15"
-    ],
-    [
-     "12:45",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
   },
   {
    "id": "33eb9c8b4cac",
