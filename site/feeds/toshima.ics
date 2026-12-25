@@ -23,6 +23,20 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07owIF&sy=2026&sm=11&sd=1&ey=2026&em=12&ed=31
 END:VEVENT
 BEGIN:VEVENT
+UID:bc240f42f5f2@kenketsu-bus
+DTSTAMP:20261225T011938Z
+DTSTART:20270107T010000Z
+DTEND:20270107T070000Z
+SUMMARY:献血バス 豊島区役所
+LOCATION:東京都豊島区南池袋2-45-1
+DESCRIPTION:受付: 10:00~16:00\nWeb予約 (ラブラッド): https://www.k
+ enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007owG1&sy=2027&s
+ m=1&sd=1&ey=2027&em=2&ed=28\n地図: https://maps.app.goo.gl/ARiE5VeZRcaxj
+ wBK8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
+URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
+ 07owG1&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28
+END:VEVENT
+BEGIN:VEVENT
 UID:408178e5d3d3@kenketsu-bus
 DTSTAMP:20261224T012831Z
 DTSTART:20270131T023000Z

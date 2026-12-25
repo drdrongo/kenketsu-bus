@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-25T01:28:22+09:00",
+ "updated_at": "2026-12-25T10:19:38+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -7985,6 +7985,27 @@
    "first_seen": "2026-12-24T10:28:31+09:00"
   },
   {
+   "id": "bc240f42f5f2",
+   "date": "2027-01-07",
+   "city": "豊島区",
+   "slug": "toshima",
+   "venue": "豊島区役所",
+   "address": "東京都豊島区南池袋2-45-1",
+   "map": "https://maps.app.goo.gl/ARiE5VeZRcaxjwBK8",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007owG1&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-25T10:19:38+09:00"
+  },
+  {
    "id": "ef9bd137df62",
    "date": "2027-01-08",
    "city": "八王子市",
@@ -9672,6 +9693,32 @@
    "first_seen": "2026-12-24T10:28:31+09:00"
   },
   {
+   "id": "ab1cb2ddf906",
+   "date": "2027-01-20",
+   "city": "港区",
+   "slug": "minato",
+   "venue": "港区役所",
+   "address": "東京都港区芝公園1-5-25",
+   "map": "https://maps.app.goo.gl/dyF37bQghEqjGhuF9",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oagZ&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:30",
+    "13:00~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:30"
+    ],
+    [
+     "13:00",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-25T10:19:38+09:00"
+  },
+  {
    "id": "bd9334386fd7",
    "date": "2027-01-21",
    "city": "中央区",
@@ -10412,6 +10459,32 @@
    "first_seen": "2026-12-24T10:28:31+09:00"
   },
   {
+   "id": "8394ae2a272f",
+   "date": "2027-01-26",
+   "city": "港区",
+   "slug": "minato",
+   "venue": "芝パークビル",
+   "address": "東京都港区芝公園2-4-1",
+   "map": "https://maps.app.goo.gl/xrVRSzvsgvzKRvGn9",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oaSI&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "10:00~11:00",
+    "12:30~16:00"
+   ],
+   "sessions": [
+    [
+     "10:00",
+     "11:00"
+    ],
+    [
+     "12:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-25T10:19:38+09:00"
+  },
+  {
    "id": "a2db82ca586f",
    "date": "2027-01-26",
    "city": "町田市",
@@ -10639,6 +10712,27 @@
     ]
    ],
    "first_seen": "2026-12-24T10:28:31+09:00"
+  },
+  {
+   "id": "cd235121a462",
+   "date": "2027-01-29",
+   "city": "文京区",
+   "slug": "bunkyo",
+   "venue": "東京都立駒込病院 救急入口外",
+   "address": "文京区本駒込3-18-22",
+   "map": "https://maps.app.goo.gl/EiCH5tkMKmjkRCc88",
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007odMa&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
+   "notes": [],
+   "hours": [
+    "13:30~16:00"
+   ],
+   "sessions": [
+    [
+     "13:30",
+     "16:00"
+    ]
+   ],
+   "first_seen": "2026-12-25T10:19:38+09:00"
   },
   {
    "id": "6efbd5265911",
