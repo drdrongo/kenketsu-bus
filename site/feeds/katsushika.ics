@@ -128,21 +128,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07ovZk&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:829f634a53cf@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261226T003000Z
-DTEND:20261226T070000Z
-SUMMARY:献血バス 赤十字血液センター 葛飾事業所
-LOCATION:東京都葛飾区亀有5-14-15
-DESCRIPTION:受付: 9:30~11:30 / 13:00~16:00\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007o
- tT2&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
- /qbsiDxWhq6F1M7zu7\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
- 3_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07otT2&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:df3ab83bd9cb@kenketsu-bus
 DTSTAMP:20261209T054423Z
 DTSTART:20270101T003000Z

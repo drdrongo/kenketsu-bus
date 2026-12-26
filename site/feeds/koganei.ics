@@ -54,21 +54,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07p4fY&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:8ef0cb8d55ea@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261226T023000Z
-DTEND:20261226T070000Z
-SUMMARY:献血バス ソコラ武蔵小金井クロス
-LOCATION:東京都小金井市本町6-2-30
-DESCRIPTION:受付: 11:30‐16:00\nWeb予約 (ラブラッド): https://www
- .kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007276g&sy=2026
- &sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/wBtQvfDKzS
- 6qe2xZA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.ht
- ml
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07276g&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:05c8c47dacce@kenketsu-bus
 DTSTAMP:20261224T012831Z
 DTSTART:20270113T003000Z

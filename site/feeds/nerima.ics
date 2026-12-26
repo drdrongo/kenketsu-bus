@@ -108,22 +108,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07oru7&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:d1058a479731@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261226T010000Z
-DTEND:20261226T070000Z
-SUMMARY:献血バス 練馬駅北口バスロータリー
-LOCATION:東京都練馬区練馬1-3-5練馬駅北口バスロータリー
- 内路上
-DESCRIPTION:受付: 10:00~12:00 / 13:30~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000
- J1G8&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/5BXosUDV63h3ZeUJA\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x0000
- 00J1G8&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:16f7408fbb4f@kenketsu-bus
 DTSTAMP:20261126T185849Z
 DTSTART:20261227T010000Z
