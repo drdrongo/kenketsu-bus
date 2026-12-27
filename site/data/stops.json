@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-27T00:40:51+09:00",
+ "updated_at": "2026-12-28T01:08:27+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6230,261 +6230,6 @@
    "first_seen": "2026-12-08T07:50:33+09:00"
   },
   {
-   "id": "ed3149e015a1",
-   "date": "2026-12-27",
-   "city": "八王子市",
-   "slug": "hachioji",
-   "venue": "八王子駅南口総合事務所",
-   "address": "東京都八王子市子安町4-7-1サザンスカイタワー八王子4階",
-   "map": "https://maps.app.goo.gl/Jtcu9eE6LMdb9Vhj9",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p6JQ&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:45",
-    "13:00~15:30"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:45"
-    ],
-    [
-     "13:00",
-     "15:30"
-    ]
-   ],
-   "first_seen": "2026-11-30T11:42:57+09:00"
-  },
-  {
-   "id": "f343c41282eb",
-   "date": "2026-12-27",
-   "city": "北区",
-   "slug": "kita",
-   "venue": "王子五丁目団地",
-   "address": "東京都北区王子5-2-2",
-   "map": "https://maps.app.goo.gl/u6RAEuMgkvgjJgSy7",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000JbU0&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "e357afa3f527",
-   "date": "2026-12-27",
-   "city": "品川区",
-   "slug": "shinagawa",
-   "venue": "東急武蔵小山駅前ロータリー",
-   "address": "東京都品川区小山3‐4‐8",
-   "map": "https://maps.app.goo.gl/Ej9k4BighGUohmft6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob0k&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-02T15:53:01+09:00"
-  },
-  {
-   "id": "04ada8240616",
-   "date": "2026-12-27",
-   "city": "大田区",
-   "slug": "ota",
-   "venue": "マチノマ大森",
-   "address": "東京都大田区大森西3-1-38",
-   "map": "https://maps.app.goo.gl/wCyDtuiC4KPBuemS6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000006Uru8&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "ec0bb59d9adc",
-   "date": "2026-12-27",
-   "city": "府中市",
-   "slug": "fuchu",
-   "venue": "府中運転免許試験場",
-   "address": "東京都府中市多磨町3-1-1",
-   "map": "https://maps.app.goo.gl/sPKck5qCPKaxNdri7",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ojmQ&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "9:40~16:00"
-   ],
-   "sessions": [
-    [
-     "09:40",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "749c1c89d017",
-   "date": "2026-12-27",
-   "city": "板橋区",
-   "slug": "itabashi",
-   "venue": "高島平団地 東武ストア前",
-   "address": "東京都板橋区高島平2-33",
-   "map": "https://maps.app.goo.gl/GdqHjMo8sAvHgwoz6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ourp&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~12:00",
-    "13:30~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "12:00"
-    ],
-    [
-     "13:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "e51b7dd87b42",
-   "date": "2026-12-27",
-   "city": "江戸川区",
-   "slug": "edogawa",
-   "venue": "都営新宿線船堀駅北口広場",
-   "address": "東京都江戸川区船堀3-6",
-   "map": "https://maps.app.goo.gl/mEoHmkpVEMx6UMBf6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovZg&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "16f7408fbb4f",
-   "date": "2026-12-27",
-   "city": "練馬区",
-   "slug": "nerima",
-   "venue": "石神井公園駅中央口",
-   "address": "東京都練馬区石神井町3-23-10",
-   "map": "https://maps.app.goo.gl/dBvPKV67sPMDxKYz9",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K00000FvNb5&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~12:00",
-    "13:30~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "12:00"
-    ],
-    [
-     "13:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "e57a461a0885",
-   "date": "2026-12-27",
-   "city": "荒川区",
-   "slug": "arakawa",
-   "venue": "LaLaテラス南千住",
-   "address": "東京都荒川区南千住4-7-2",
-   "map": "https://maps.app.goo.gl/fTKyTt4ssnqhjdpM9",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007otfy&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~12:30",
-    "14:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "12:30"
-    ],
-    [
-     "14:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "9bc2ebeada3d",
-   "date": "2026-12-27",
-   "city": "足立区",
-   "slug": "adachi",
-   "venue": "北千住駅東口ロータリー",
-   "address": "東京都足立区千住旭町4-6",
-   "map": "https://maps.app.goo.gl/CYYyaQ2gVVVyJcy56",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000ImrL&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
    "id": "c7483a0ac2fc",
    "date": "2026-12-28",
    "city": "八王子市",
@@ -7732,7 +7477,7 @@
    "venue": "東急武蔵小山駅前ロータリー",
    "address": "東京都品川区小山3‐4‐8",
    "map": "https://maps.app.goo.gl/Ej9k4BighGUohmft6",
-   "reserve": null,
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob0k&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
    "notes": [],
    "hours": [
     "10:00~11:30",
@@ -9805,7 +9550,7 @@
    "venue": "東急武蔵小山駅前ロータリー",
    "address": "東京都品川区小山3‐4‐8",
    "map": "https://maps.app.goo.gl/Ej9k4BighGUohmft6",
-   "reserve": null,
+   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob0k&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
    "notes": [],
    "hours": [
     "10:00~11:30",
