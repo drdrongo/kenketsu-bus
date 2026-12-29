@@ -3652,53 +3652,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07odLC&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:4ef2701cdabe@kenketsu-bus
-DTSTAMP:20261215T152448Z
-DTSTART:20261229T020000Z
-DTEND:20261229T063000Z
-SUMMARY:献血バス 両国国技館
-LOCATION:東京都墨田区横網1-3-28
-DESCRIPTION:受付: 11:00-15:30\nWeb予約 (ラブラッド): https://www.k
- enketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&from=prefecture&pl
- aceId=a0p0K000007out1&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https
- ://maps.app.goo.gl/52dS534yY9ETPxWo8\n出典: https://www.bs.jrc.or.jp/ktk
- s/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp/reservationedit?accountId=0010K00001t6TRcQAM&fr
- om=prefecture&placeId=a0p0K000007out1&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=3
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b70e829959b8@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261229T003000Z
-DTEND:20261229T063000Z
-SUMMARY:献血バス イオンモール日の出
-LOCATION:東京都西多摩郡日の出町大字平井字三吉野桜木237
- -3
-DESCRIPTION:受付: 9:30~11:30 / 13:00~15:30\nWeb予約 (ラブラッド): 
- https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007p
- 7uf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl
- /PmbFaNJjAyRv2zjV6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_0
- 3_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07p7uf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:11577949fc58@kenketsu-bus
-DTSTAMP:20261126T185849Z
-DTSTART:20261229T010000Z
-DTEND:20261229T070000Z
-SUMMARY:献血バス イオンモール多摩平の森
-LOCATION:東京都日野市多摩平2-4-1
-DESCRIPTION:受付: 10:00~11:30 / 13:00~16:00\nWeb予約 (ラブラッド):
-  https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007
- ovSf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.g
- l/rwANXK358otarHCt6\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_
- 03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07ovSf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:06ec31fd8e5d@kenketsu-bus
 DTSTAMP:20261214T093046Z
 DTSTART:20261229T010000Z
@@ -3712,32 +3665,6 @@ DESCRIPTION:受付: 10:00-11:00 / 12:30-16:00\nWeb予約 (ラブラッド):
  e/m1_03_kenbus.html
 URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0pfS0000
  01pgXhQAI&sy=2026&sm=12&sd=08&ey=2026&em=12&ed=31
-END:VEVENT
-BEGIN:VEVENT
-UID:49d661370b41@kenketsu-bus
-DTSTAMP:20261218T154453Z
-DTSTART:20261229T020000Z
-DTEND:20261229T073000Z
-SUMMARY:献血バス 花の広場
-LOCATION:東京都江東区有明3丁目7-7
-DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
- より早く受付を終了させていただく場合がございます
- 。\n地図: https://maps.app.goo.gl/V9tDvHhicZA9hwyMA\n出典: https://ww
- w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-END:VEVENT
-BEGIN:VEVENT
-UID:47f72078549e@kenketsu-bus
-DTSTAMP:20261218T154453Z
-DTSTART:20261229T020000Z
-DTEND:20261229T070000Z
-SUMMARY:献血バス 防災公園 南口
-LOCATION:東京都江東区有明3-8-35
-DESCRIPTION:受付: 11:00~16:00 ※当日の来場状況により、予定
- より早く受付を終了させていただく場合がございます
- 。\n地図: https://maps.app.goo.gl/uakXMrwvJYiUQExS8\n出典: https://ww
- w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c0b605cadbba@kenketsu-bus
