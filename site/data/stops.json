@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-30T02:13:52+09:00",
+ "updated_at": "2026-12-31T01:58:39+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6308,79 +6308,6 @@
    "first_seen": "2026-12-14T18:30:46+09:00"
   },
   {
-   "id": "c0b605cadbba",
-   "date": "2026-12-30",
-   "city": "八王子市",
-   "slug": "hachioji",
-   "venue": "京王線南大沢駅",
-   "address": "東京都八王子市南大沢2-29",
-   "map": "https://maps.app.goo.gl/FS4gkFB3ByggntQM8",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "11:30~16:00"
-   ],
-   "sessions": [
-    [
-     "11:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-30T11:42:57+09:00"
-  },
-  {
-   "id": "c8b3b00966df",
-   "date": "2026-12-30",
-   "city": "日野市",
-   "slug": "hino",
-   "venue": "イオンモール多摩平の森",
-   "address": "東京都日野市多摩平2-4-1",
-   "map": "https://maps.app.goo.gl/rwANXK358otarHCt6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovSf&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
-   "id": "1eebeec8d52f",
-   "date": "2026-12-30",
-   "city": "東久留米市",
-   "slug": "higashikurume",
-   "venue": "イオンモール東久留米",
-   "address": "東京都東久留米市南沢5-17-62",
-   "map": "https://maps.app.goo.gl/DiQc11coSEKKvq7f6",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007pAYz&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31",
-   "notes": [],
-   "hours": [
-    "10:20~12:30",
-    "14:00‐16:30"
-   ],
-   "sessions": [
-    [
-     "10:20",
-     "12:30"
-    ],
-    [
-     "14:00",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-11-27T03:58:49+09:00"
-  },
-  {
    "id": "f52790183c4b",
    "date": "2026-12-30",
    "city": "江戸川区",
@@ -6405,48 +6332,6 @@
     ]
    ],
    "first_seen": "2026-12-15T15:35:59+09:00"
-  },
-  {
-   "id": "f7e540c2c7ce",
-   "date": "2026-12-30",
-   "city": "江東区",
-   "slug": "koto",
-   "venue": "花の広場",
-   "address": "東京都江東区有明3丁目7-7",
-   "map": "https://maps.app.goo.gl/V9tDvHhicZA9hwyMA",
-   "reserve": null,
-   "notes": [],
-   "hours": [
-    "11:00~16:30 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
-   ],
-   "sessions": [
-    [
-     "11:00",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-12-19T00:44:53+09:00"
-  },
-  {
-   "id": "a89c0521b701",
-   "date": "2026-12-30",
-   "city": "江東区",
-   "slug": "koto",
-   "venue": "防災公園 南口",
-   "address": "東京都江東区有明3-8-35",
-   "map": "https://maps.app.goo.gl/uakXMrwvJYiUQExS8",
-   "reserve": null,
-   "notes": [],
-   "hours": [
-    "11:00~16:00 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
-   ],
-   "sessions": [
-    [
-     "11:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-19T00:44:53+09:00"
   },
   {
    "id": "65abe0756311",

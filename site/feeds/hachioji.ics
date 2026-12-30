@@ -181,20 +181,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07pAP6&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:c0b605cadbba@kenketsu-bus
-DTSTAMP:20261130T024257Z
-DTSTART:20261230T023000Z
-DTEND:20261230T070000Z
-SUMMARY:献血バス 京王線南大沢駅
-LOCATION:東京都八王子市南大沢2-29
-DESCRIPTION:受付: 11:30~16:00\nWeb予約 (ラブラッド): https://www.k
- enketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007oqRe&sy=2026&s
- m=12&sd=1&ey=2027&em=1&ed=31\n地図: https://maps.app.goo.gl/FS4gkFB3Bygg
- ntQM8\n出典: https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
- 07oqRe&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
-END:VEVENT
-BEGIN:VEVENT
 UID:de4104a97757@kenketsu-bus
 DTSTAMP:20261209T054423Z
 DTSTART:20270103T003000Z
