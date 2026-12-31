@@ -3697,19 +3697,6 @@ URL:https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K0000
  07obOv&sy=2026&sm=12&sd=1&ey=2027&em=1&ed=31
 END:VEVENT
 BEGIN:VEVENT
-UID:f1d11257bcc5@kenketsu-bus
-DTSTAMP:20261218T154453Z
-DTSTART:20261231T020000Z
-DTEND:20261231T073000Z
-SUMMARY:献血バス 花の広場
-LOCATION:東京都江東区有明3丁目7-7
-DESCRIPTION:受付: 11:00~16:30 ※当日の来場状況により、予定
- より早く受付を終了させていただく場合がございます
- 。\n地図: https://maps.app.goo.gl/V9tDvHhicZA9hwyMA\n出典: https://ww
- w.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-URL:https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html
-END:VEVENT
-BEGIN:VEVENT
 UID:12f206485f44@kenketsu-bus
 DTSTAMP:20261209T054423Z
 DTSTART:20270101T023000Z

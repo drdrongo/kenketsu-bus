@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2026-12-31T01:58:39+09:00",
+ "updated_at": "2027-01-01T02:09:56+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6358,27 +6358,6 @@
     ]
    ],
    "first_seen": "2026-12-16T13:18:11+09:00"
-  },
-  {
-   "id": "f1d11257bcc5",
-   "date": "2026-12-31",
-   "city": "江東区",
-   "slug": "koto",
-   "venue": "花の広場",
-   "address": "東京都江東区有明3丁目7-7",
-   "map": "https://maps.app.goo.gl/V9tDvHhicZA9hwyMA",
-   "reserve": null,
-   "notes": [],
-   "hours": [
-    "11:00~16:30 ※当日の来場状況により、予定より早く受付を終了させていただく場合がございます。"
-   ],
-   "sessions": [
-    [
-     "11:00",
-     "16:30"
-    ]
-   ],
-   "first_seen": "2026-12-19T00:44:53+09:00"
   },
   {
    "id": "12f206485f44",
