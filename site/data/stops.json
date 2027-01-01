@@ -1,7 +1,7 @@
 {
  "source": "https://www.bs.jrc.or.jp/ktks/tokyo/place/m1_03_kenbus.html",
  "first_run": "2026-10-09T14:27:35+09:00",
- "updated_at": "2027-01-01T02:09:56+09:00",
+ "updated_at": "2027-01-02T02:22:05+09:00",
  "wards": [
   {
    "name": "千代田区",
@@ -6358,105 +6358,6 @@
     ]
    ],
    "first_seen": "2026-12-16T13:18:11+09:00"
-  },
-  {
-   "id": "12f206485f44",
-   "date": "2027-01-01",
-   "city": "台東区",
-   "slug": "taito",
-   "venue": "浅草ビューホテルアネックス六区前",
-   "address": "東京都台東区浅草2-9-10",
-   "map": "https://maps.app.goo.gl/YD6zBM7puzDsMtn1A",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p2x000000IA9Q&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
-   "notes": [],
-   "hours": [
-    "11:30~16:00"
-   ],
-   "sessions": [
-    [
-     "11:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-09T14:44:23+09:00"
-  },
-  {
-   "id": "8456f8a93552",
-   "date": "2027-01-01",
-   "city": "大田区",
-   "slug": "ota",
-   "venue": "大本山池上本門寺 仁王門脇",
-   "address": "東京都大田区池上1−1−1",
-   "map": "https://maps.app.goo.gl/bwzQzLfRawASpwhz7",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ob1J&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
-   "notes": [],
-   "hours": [
-    "10:00~11:30",
-    "13:00~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "11:30"
-    ],
-    [
-     "13:00",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-09T14:44:23+09:00"
-  },
-  {
-   "id": "df3ab83bd9cb",
-   "date": "2027-01-01",
-   "city": "葛飾区",
-   "slug": "katsushika",
-   "venue": "JR亀有駅南口",
-   "address": "東京都葛飾区亀有3-26-1",
-   "map": "https://maps.app.goo.gl/6gABKxV5do3gMLZ18",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007orv3&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
-   "notes": [],
-   "hours": [
-    "9:30~12:00",
-    "13:30~15:30"
-   ],
-   "sessions": [
-    [
-     "09:30",
-     "12:00"
-    ],
-    [
-     "13:30",
-     "15:30"
-    ]
-   ],
-   "first_seen": "2026-12-09T14:44:23+09:00"
-  },
-  {
-   "id": "9b537b304042",
-   "date": "2027-01-01",
-   "city": "足立区",
-   "slug": "adachi",
-   "venue": "東武線 西新井駅西口",
-   "address": "東京都足立区西新井栄町2-1-1",
-   "map": "https://maps.app.goo.gl/r4Et3zRmQUTxzDVX8",
-   "reserve": "https://www.kenketsu.jp:443/ReservationByTypeConfirm?placeMst=a0p0K000007ovZl&sy=2027&sm=1&sd=1&ey=2027&em=2&ed=28",
-   "notes": [],
-   "hours": [
-    "10:00~12:00",
-    "13:30~16:00"
-   ],
-   "sessions": [
-    [
-     "10:00",
-     "12:00"
-    ],
-    [
-     "13:30",
-     "16:00"
-    ]
-   ],
-   "first_seen": "2026-12-09T14:44:23+09:00"
   },
   {
    "id": "efcad19621c5",
